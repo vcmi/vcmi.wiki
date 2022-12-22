@@ -7,7 +7,7 @@
 - Closer and frequent integration with distributing platforms (google store, altstore, ideally appstore)
 - Port VCMI launcher to Android
 
-## Online Mode
+## [Online Mode](https://github.com/vcmi/vcmi/labels/multiplayer)
 - [Speeding up](https://github.com/vcmi/vcmi/issues/1133)
 - [Async multiplayer](https://github.com/vcmi/vcmi/issues/1220)
 - Better user experience
@@ -24,7 +24,7 @@
 ## Modding System
 - Improve flexibility for configurable objects (ideally all standard objects shall be configurable), 
 - [Sod as mod](https://github.com/vcmi/vcmi/milestone/3)
-- [Map editor](https://github.com/vcmi/vcmi/issues?q=is%3Aopen+is%3Aissue+label%3Aeditor)
+- [Map editor](https://github.com/vcmi/vcmi/labels/editor)
 - Implement other modding tools
   - Resource viewer embedded into map editor
   - Campaign editor
