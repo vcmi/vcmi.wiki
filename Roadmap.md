@@ -38,7 +38,7 @@
   - Utilize more spells
   - Proper moment for retreat/surrender
   - Use some battle tricks (surround shooters, etc)
-- [Adventure AI](https://github.com/vcmi/vcmi/issues?q=is%3Aopen+is%3Aissue+label%3Anullkillerai)
+- [Adventure AI](https://github.com/vcmi/vcmi/labels/nullkillerai)
 
 ## Easy of development
 - Automatic test system
