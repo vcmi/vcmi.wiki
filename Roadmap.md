@@ -1,8 +1,5 @@
 ## Game engine features
-- Support remaining H3 features
-  - [Battle-related bugs & missing functionalities](https://github.com/vcmi/vcmi/issues/1219)
-  - [Sieges: bugs & missing features](https://github.com/vcmi/vcmi/issues/1236)
-  - [Authenticity campaign bugs with the original](https://github.com/vcmi/vcmi/issues/1167)
+- [Support remaining H3 features](https://github.com/vcmi/vcmi/labels/h3feature)
 - GUI update to replace sdl1 stuff with SDL2 and potentially introduce shaders support and GPU acceleration
 
 ## Mobile Platforms
