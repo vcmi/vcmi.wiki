@@ -3,10 +3,7 @@
 - GUI update to replace sdl1 stuff with SDL2 and potentially introduce shaders support and GPU acceleration
 
 ## Mobile Platforms
-- Adopt interface to touchscreen devices
-  - [New UI for melee attack](https://github.com/vcmi/vcmi/issues/983)
-  - [Scrolling via touch](https://github.com/vcmi/vcmi/issues/1037)
-  - [Implement "space" behaviour for iOS](https://github.com/vcmi/vcmi/issues/1161)
+- [Adopt interface to touchscreen devices](https://github.com/vcmi/vcmi/labels/touchscreen)
 - Closer and frequent integration with distributing platforms (google store, altstore, ideally appstore)
 - Port VCMI launcher to Android
 
