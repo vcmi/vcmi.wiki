@@ -25,6 +25,7 @@
 ## Hota/HDMod features
 - [Quick battle](https://github.com/vcmi/vcmi/pull/1108)
 - Simultaneous turns
+- [Support Hota map format](https://github.com/vcmi/vcmi/issues/1259)
 
 ## Modding System
 - Improve flexibility for configurable objects (ideally all standard objects shall be configurable), 
