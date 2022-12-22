@@ -19,7 +19,7 @@
 - Better user experience
   - [#1170](https://github.com/vcmi/vcmi/issues/1170)
   - [#1171](https://github.com/vcmi/vcmi/issues/1171)
-- [Replay opponent turn](https://github.com/vcmi/vcmi/issues/818])
+- [Replay opponent turn](https://github.com/vcmi/vcmi/issues/818)
 - Timer
 
 ## Hota/HDMod features
