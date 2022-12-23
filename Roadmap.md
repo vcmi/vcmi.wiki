@@ -11,10 +11,14 @@
 - **Current assignee**: [IvanSavenko](https://github.com/IvanSavenko)
 
 ## Mobile Platforms
-- [Adopt interface to touchscreen devices](https://github.com/vcmi/vcmi/labels/touchscreen)
-- Closer and frequent integration with distributing platforms (google store, altstore, ideally appstore)
-- Port VCMI launcher to Android
-
+### [Adopt interface to touchscreen devices](https://github.com/vcmi/vcmi/labels/touchscreen)
+- TODO: who among devs is interested in this? When do we expect any progress on this?
+### Closer and frequent integration with distributing platforms (google store, altstore, ideally appstore)
+- TODO: what exactly is "Closer and frequent integration"? What blocks us from doing this? 
+- TODO: Who among devs is interested in this? When do we expect any progress on this?
+### Port VCMI launcher to Android
+- TODO: What is current state with Android Launcher? What blocks us from doing this?
+- TODO: Who among devs is interested in this? When do we expect any progress on this?
 ## [Online Mode](https://github.com/vcmi/vcmi/labels/multiplayer)
 - [Speeding up](https://github.com/vcmi/vcmi/issues/1133)
 - [Async multiplayer](https://github.com/vcmi/vcmi/issues/1220)
