@@ -1,6 +1,6 @@
 ## Game engine features
 - [Support remaining H3 features](https://github.com/vcmi/vcmi/labels/h3feature)
-- GUI update to replace sdl1 stuff with SDL2 and potentially introduce shaders support and GPU acceleration
+- [SDL abstraction layer & hardware acceleration](https://github.com/vcmi/vcmi/issues/1263)
 
 ## Mobile Platforms
 - [Adopt interface to touchscreen devices](https://github.com/vcmi/vcmi/labels/touchscreen)
