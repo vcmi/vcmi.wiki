@@ -1,6 +1,14 @@
 ## Game engine features
-- [Support remaining H3 features](https://github.com/vcmi/vcmi/labels/h3feature)
-- [SDL abstraction layer & hardware acceleration](https://github.com/vcmi/vcmi/issues/1263)
+### [Support remaining H3 features](https://github.com/vcmi/vcmi/labels/h3feature)
+- **Description**: Original goal of vcmi project, as of right now almost all H3 features are supported. However, most of remaining features often require somewhat extensive changes.
+- **Current estimation**: vcmi-1.2 (Battles), unknown(Full support)
+- **Priority**: medium
+- **Current assignee**: [IvanSavenko](https://github.com/IvanSavenko)
+### [SDL abstraction layer & hardware acceleration](https://github.com/vcmi/vcmi/issues/1263)
+- **Description**: While hardware acceleration is not critically important for vcmi, most of preceding steps are necessary for general code improvement.
+- **Current estimation**: vcmi-1.2 (Testing), unknown (Full support)
+- **Priority**: medium
+- **Current assignee**: [IvanSavenko](https://github.com/IvanSavenko)
 
 ## Mobile Platforms
 - [Adopt interface to touchscreen devices](https://github.com/vcmi/vcmi/labels/touchscreen)
@@ -22,15 +30,22 @@
 - [Support Hota map format](https://github.com/vcmi/vcmi/issues/1259)
 
 ## Modding System
-- Improve flexibility for configurable objects (ideally all standard objects shall be configurable), 
-- [Sod as mod](https://github.com/vcmi/vcmi/milestone/3)
-- [Map editor](https://github.com/vcmi/vcmi/labels/editor)
-- Implement other modding tools
+### Flexibility for configurable objects 
+- TODO: describe what else needs to be exposed to modding system
+### [Sod as mod](https://github.com/vcmi/vcmi/milestone/3)
+- TODO: describe why we need this
+### [Map editor](https://github.com/vcmi/vcmi/labels/editor)
+- TODO: describe in general what still needs to be done with editor
+### Implement other modding tools
   - Resource viewer embedded into map editor
   - Campaign editor
   - RMG template editor
-- Fundaments for scripting support is made, the scripting features just need to be gradually implemented
-- Some missing WoG features like reviving commanders for money
+### Scripting
+- Description: Fundaments for scripting support is made, the scripting features just need to be gradually implemented
+- Potential assignee: None?
+### Missing WoG features
+- Descriptions: Implement some missing WoG features like reviving commanders for money
+- Potential assignee: None?
 
 ## AI
 - [Battle AI](https://github.com/vcmi/vcmi/labels/battleai)
