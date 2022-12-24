@@ -35,11 +35,11 @@
 
 ## Modding System
 ### Flexibility for configurable objects 
-- TODO: describe what else needs to be exposed to modding system
+  - TODO: describe what else needs to be exposed to modding system
 ### [Sod as mod](https://github.com/vcmi/vcmi/milestone/3)
-- TODO: describe why we need this
+  - Details and solution description are [here](https://github.com/vcmi/vcmi/issues/1158)
 ### [Map editor](https://github.com/vcmi/vcmi/labels/editor)
-- TODO: describe in general what still needs to be done with editor
+  - [List of tasks](https://github.com/Nordsoft91/vcmi/issues) to be done in originator's fork
 ### Implement other modding tools
   - Resource viewer embedded into map editor
   - Campaign editor
@@ -64,7 +64,7 @@
   - Run unit tests on GitHub actions - implement resources stub for it
 - Automatic data installation
   - Installation wizard from launcher which copies necessary resources automatically
-- Better documentation for code and for dodders
+- Better documentation for code and for modders
 
 ## Exclusive Content
 - High quality mods at scale of add-ons, which should contain
