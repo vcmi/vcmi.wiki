@@ -1,8 +1,8 @@
 **Last Updated: 24th December, 2022**
 
-### GLossary
+### Glossary
 
-* VCMI team - a community of VCMI developers, modders and testers. It is not some officially registered organization.
+* VCMI team - a community of VCMI developers, mod makers and testers. It is not some officially registered organization.
 * VCMI app - an application provided by VCMI team.
 
 ### Single player
