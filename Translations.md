@@ -41,7 +41,7 @@ TODO: write me
 ### Adding new languages
 In order to add new language it needs to be added in multiple locations in source code:
 - Generate new .ts files for launcher and map editor, either by running `lupdate` with name of new .ts or by copying english.ts and editing language tag in the header.
-- Add new language into Launcher UI drop-down selector and name new string "<native name for language> (<english name for language>)"
+- Add new language into Launcher UI drop-down selector and name new string `<native name for language> (<english name for language>)`
 - Add new language into array of possible values for said selector
 
 Also, make full search for a name of an existing language to ensure that there are not other places not referenced here
