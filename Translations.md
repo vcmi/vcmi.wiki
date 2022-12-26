@@ -13,7 +13,23 @@ TODO: write me
 TODO: write me
 
 ### Translation of mod information
-TODO: write me
+In order to display information in Launcher in language selected by user add following block into your mod.json:
+```
+	"<language>" : {
+		"name" : "<translated name>",
+		"description" : "<translated description>",
+		"author" : "<translated author>",
+		"modType" : "<translated mod type>",
+	},
+```
+List of currently supported values for language parameter:
+- english
+- german
+- polish
+- russian
+- ukrainian
+
+However, normally you don't need to use block for English. Instead, English text should remain in root section of your mod.json file, to be used when game can not find translated version.
 
 ### Translation of mod content
 TODO: write me
