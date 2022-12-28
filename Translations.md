@@ -46,13 +46,16 @@ In order to add new language it needs to be added in multiple locations in sourc
 - Add new language into array of possible values for said selector
 
 Also, make full search for a name of an existing language to ensure that there are not other places not referenced here
-
-### Updating translation of Launcher and Map Editor
+### Updating translation of Launcher and Map Editor to include new strings
 At the moment, build system will generate binary translation files (.qs) that can be opened by Qt.
 However, any new or changed lines will not be added into existing .ts files.
 In order to update .ts files manually, open command line shell in `mapeditor` or `launcher` source directories and execute command
 ```
-lupdate -no-obsolete * -ts translations/*.ts
+lupdate -no-obsolete * -ts translation/*.ts
 ```
 This will remove any no longer existing lines from translation and add any new lines for all translations.
 There *may* be a way to do the same via QtCreator UI or via CMake, if you find one feel free to update this information.
+### Updating translation of Launcher and Map Editor using new .ts file from translators
+Generally, this should be as simple as overwriting old files. Things that may be necessary if translation update is not visible in executable:
+- Rebuild subproject (map editor/launcher).
+- Regenerate translations via `lupdate -no-obsolete * -ts translation/*.ts`
