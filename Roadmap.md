@@ -6,7 +6,7 @@
 - **Current assignee**: [IvanSavenko](https://github.com/IvanSavenko)
 ### [SDL abstraction layer & hardware acceleration](https://github.com/vcmi/vcmi/issues/1263)
 - **Description**: While hardware acceleration is not critically important for vcmi, most of preceding steps are necessary for general code improvement.
-- **Current estimation**: vcmi-1.2 (Testing), unknown (Full support)
+- **Current estimation**: vcmi-1.3 (Testing), unknown (Full support)
 - **Priority**: medium
 - **Current assignee**: [IvanSavenko](https://github.com/IvanSavenko)
 
