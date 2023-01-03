@@ -19,16 +19,8 @@
 ### Port VCMI launcher to Android
 - TODO: What is current state with Android Launcher? What blocks us from doing this?
 - TODO: Who among devs is interested in this? When do we expect any progress on this?
-## [Online Mode](https://github.com/vcmi/vcmi/labels/multiplayer)
-- [Speeding up](https://github.com/vcmi/vcmi/issues/1133)
-- [Async multiplayer](https://github.com/vcmi/vcmi/issues/1220)
-- Better user experience
-  - [#1170](https://github.com/vcmi/vcmi/issues/1170)
-  - [#1171](https://github.com/vcmi/vcmi/issues/1171)
-- [Replay opponent turn](https://github.com/vcmi/vcmi/issues/818)
-- Timer
-
 ## Hota/HDMod features
+- [Better online mode](https://github.com/vcmi/vcmi/issues/1361)
 - [Quick battle](https://github.com/vcmi/vcmi/pull/1108)
 - Simultaneous turns
 - [Support Hota map format](https://github.com/vcmi/vcmi/issues/1259)
