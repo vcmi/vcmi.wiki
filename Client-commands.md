@@ -1,4 +1,4 @@
-### Client commands are set of predefined commands that are supported by VCMI, but unline cheats they perform utility actions that do not alter state of the gameplay.
+### Client commands are set of predefined commands that are supported by VCMI, but unlike cheats they perform utility actions that do not alter state of the gameplay.
 As of release 1.1 and earlier, they work by typing them in console that is separated from game window on desktop versions of VCMI Client. Windows builds of VCMI run separate console window by default, on other platforms you can access it by running VCMI Client from command line.
 ### Available commands, with their arguments wrapped in <>:
 * die, fool - quits game
