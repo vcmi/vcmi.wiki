@@ -21,6 +21,6 @@ As of release 1.1 and earlier, they work by typing them in console that is separ
 * activate <0/1/2> - developer command with no current use, apparently broken long ago - supposed to activate game windows
 * redraw - developer command - forces full graphical redraw
 * screen - developer command - shows value of screenBuf variable, which prints "screen" when adventure map has current focus, "screen2" otherwise, and dumps values of both screen surfaces to .bmp files
-* unlock pim - developer command - unlocks specific mutex know in vcmi code as "pim"
+* unlock pim - developer command - unlocks specific mutex known in vcmi code as "pim"
 * not dialog - developer command - sets state indicating if dialog box is active to "no"
 * tell hs <hero ID - for example 81 = Arlach from Dungeon> <artifact slot ID> - developer command, works when called during gameplay, says what artifact is present on artifact slot with specific ID for hero
