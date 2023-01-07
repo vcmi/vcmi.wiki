@@ -14,13 +14,13 @@ As of release 1.1 and earlier, they work by typing them in console that is separ
 * mp - while on adventure map and hero is selected - shows current movement points, max movement points on land and on water
 * bonuses - shows bonuses of currently selected adventure map object (from VCMI bonus system used in VCMI code and by modders)
 * not dialog - developer command - sets state indicating if dialog box is active to "no"
-* gui - TODO
-* tell - TODO
-* set - TODO
-* unlock - TODO
-* def2bmp - TODO
-* extract - TODO
-* setBattleAI - TODO
-* autoskip - TODO
-* gosolo - TODO
-* controlAI - TODO
+* gui - displays tree view of currently present VCMI common GUI elements
+* tell hs <hero ID - for example 81 = Arlach from Dungeon> <artifact slot ID> - developer command, works when called during gameplay, says what artifact is present on artifact slot with specific ID for hero
+* set <setting name> <on/off> - sets special temporary settings that reset on game quit. Most notable is "set showGrid on", others are fairly useless and mostly tied to command-line launch parameters, such as "headless", "autoSkip" etc.
+* unlock pim - developer command - unlocks specific mutex know in vcmi code as "pim"
+* def2bmp <.def file name> - extracts .def animation as BMP files
+* extract <relative file path> - exports file into directory used by other extraction commands
+* setBattleAI <ai name> - changes battle AI used by neutral creatures to the one specified, persists through game quit
+* autoskip - turn on/off autoskipping new turn (autopress end turn button for player on turn start)
+* gosolo - intended to work as in original H3 but broken - currently causes AI to take over until typed again
+* controlai <red/blue/tan/green/orange/purple/teal/pink (optional)> - gives you control over AI - all players if typed without argument, or specific player based on color
