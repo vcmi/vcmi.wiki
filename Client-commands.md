@@ -9,7 +9,7 @@ As of release 1.1 and earlier, they work by typing them in console that is separ
 * get txt - saves game texts into .txt files matching original heroes 3 files
 * mp - while on adventure map and hero is selected - shows current movement points, max movement points on land and on water
 * bonuses - shows bonuses of currently selected adventure map object (from VCMI bonus system used in VCMI code and by modders)
-* set <setting name> <on/off> - sets special temporary settings that reset on game quit. Most notable is "set showGrid on", others are fairly useless and mostly tied to command-line launch parameters, such as "headless", "autoSkip" etc.
+* set (setting name) (on/off) - sets special temporary settings that reset on game quit. Most notable is "set showGrid on", others are fairly useless and mostly tied to command-line launch parameters, such as "headless", "autoSkip" etc.
 * def2bmp <.def file name> - extracts .def animation as BMP files
 * extract <relative file path> - exports file into directory used by other extraction commands
 * setBattleAI <ai name> - changes battle AI used by neutral creatures to the one specified, persists through game quit
