@@ -26,9 +26,9 @@
 * `vcmimelkor` - player loses
 
 # Cheat code usage examples, beyond current player
-* `vcmieagles blue` - Will reveal FoW only for blue player.
-* `vcmieagles ai` - Will reveal FoW only for AI players.
-* `vcmieagles all` - Will reveal FoW for all players on map.
+* `vcmieagles blue` - reveals FoW only for blue player.
+* `vcmieagles ai` - reveals FoW only for AI players.
+* `vcmieagles all` - reveals FoW for all players on map.
 * `vcminahar ai` - give 1000000 movement points to each hero of every AI player
 
 > _Note: Some cheats can also be used with certain ObjectInstanceID_
