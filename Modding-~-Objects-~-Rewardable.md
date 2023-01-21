@@ -163,12 +163,12 @@
                 "upgradeChance" : 30,
                 
                 // amount of troops to grant
-                "amount" : 20
+                "amount" : 20,
               }
             ]
             
             // If true, object will be removed after accepting this reward
-            "removeObject" : true
+            "removeObject" : true,
             
             // NOT IMPLEMENTED weight to select this reward in case of "selectRandom" mode
             "selectChance": 80 
