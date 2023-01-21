@@ -124,8 +124,12 @@
             // If player already has specified skill it will be leveled up specified number of times
             "secondary": {
               "wisdom" : 1
-            }
+            },
             
+            // NOT IMPLEMENTED
+            "bonus" : {
+            },
+
             // grants artifacts
             "artifacts": [
               // Option 1 - by directly specifying an artifact
