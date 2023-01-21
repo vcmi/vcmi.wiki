@@ -117,9 +117,11 @@
             // gives primary skills
             "primary": {"attack" : 1},
             
-            // gives secondary skills
+            // gives secondary skills to hero. 
+            // If player does not have this skill it will be added at specific level
+            // If player already has specified skill it will be leveled up specified number of times
             "secondary": {
-              
+              "wisdom" : 1
             }
             
             // grants artifacts
