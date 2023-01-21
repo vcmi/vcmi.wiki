@@ -105,7 +105,9 @@
             // (NOT IMPLEMENTED) if giving mana points puts hero above mana pool, any overflow will be multiplied by specified percentage
             "manaOverflowFactor" : 50,
             
-            // sets hero mana level to specified value, not restricted to mana pool limit
+            // sets hero mana level to specified percentage value, not restricted to mana pool limit
+            // this parameter ignores current mana value and will always set it to computed value
+            // so, value of 100 will always replenish mana (Magic Well) and 200 will work as Mana Vortex
             "manaPercentage": 200, 
             
             // gives or takes movement points
