@@ -18,7 +18,7 @@
         [
           { 
             // Chance for reward to be selected. 
-            // When hero visits object, game will roll a random number in range 1-100 and pick
+            // When map is loaded, game will roll a random number in range 1-100 and pick
             // all awards that have appear chance within selected number
             "appearChance": 
             {
@@ -38,6 +38,7 @@
             /// NOTE: unless stated othervice, all number below this point can be replaced with random values, e.g.
             /// "minLevel" : { "min" : 5, "max" : 10 }
             /// In this case, actual value for minLevel will be picked randomly 
+            /// Keep in mind, that all randomization is performed on map load and will not change during the game
 
             
             // condition to get reward
