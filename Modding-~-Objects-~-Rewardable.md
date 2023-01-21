@@ -156,7 +156,6 @@
                 // NOT IMPLEMENTED required spell school
                 "school" : "fire",
               }
-
             ],
             
             // grants creatures
@@ -170,7 +169,7 @@
                 // amount of troops to grant
                 "amount" : 20,
               }
-            ]
+            ],
             
             // If true, object will be removed after accepting this reward
             "removeObject" : true,
