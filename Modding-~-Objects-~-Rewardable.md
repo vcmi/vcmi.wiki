@@ -264,6 +264,7 @@
 ### Artifacts
 - Can be used as limiter, hero must have artifact either equipped or in backpack
 - Can be used as reward, to give new artifact to a hero
+- (VCMI 1.2) Artifacts added as reward will be used for text substitution. First `%s` in text string will be replaced with name of an artifact
 
 ```js
 "artifacts": [
@@ -287,6 +288,7 @@
 ### Spells
 - Can NOT be used as limiter
 - Can be used as reward, to give new spell to a hero
+- (VCMI 1.2) Spells added as reward will be used for text substitution. First `%s` in text string will be replaced with spell name
 
 ```js
 "spells": [
