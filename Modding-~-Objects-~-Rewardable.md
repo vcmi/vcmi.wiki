@@ -141,6 +141,12 @@
 ```
 
 ## Configurable Properties
+Unless stated othervice, all number in this section can be replaced with random values, e.g.
+```js
+"minLevel" : { "min" : 5, "max" : 10 }
+```
+In this case, actual value for minLevel will be picked randomly. Keep in mind, that all randomization is performed on map load and will not change during the game
+    
 
 ### Resource
 - Can be used as limiter. To pass, player needs to have specified resources. Note that limiter will NOT take resources.
