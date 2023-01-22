@@ -1,4 +1,26 @@
+## Table of Contents
+- [Base object definition](#base-object-definition)
+- [Configurable object definition](#configurable-object-definition)
+- [Base object definition](#base-object-definition)
+- [Appear Chance definition](#appear-chance-definition)
+- [Configurable Properties](#configurable-properties)
+- - [Resource](#resource)
+- - [Experience](#experience)
+- - [Hero Level](#hero-level)
+- - [Hero Levelup](#hero-levelup)
+- - [Mana Points](#mana-points)
+- - [Mana Percentage](#mana-percentage)
+- - [Movement Points](#movement-points)
+- - [Movement Percentage](#movement-percentage)
+- - [Primary Skills](#primary-skills)
+- - [Secondary Skills](#secondary-skills)
+- - [Bonus System](#bonus-system)
+- - [Artifacts](#artifacts)
+- - [Spells](#spells)
+- - [Creatures](#creatures)
+
 ## Base object definition
+
 ```js
 {
   "baseObjectName" : {
