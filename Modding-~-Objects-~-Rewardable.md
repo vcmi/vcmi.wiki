@@ -260,3 +260,184 @@
     "selectChance": 80 
 
 ```
+      "numOfGrants": 1 
+      "dayOfWeek" : 0 
+
+### Resource
+- Can be used as limiter. To pass, player needs to have specified resources. Note that limiter will NOT take resources.
+- Can be used as reward to grant resources to player
+- Can be used as costs to take resources from player
+
+```js
+"resources": {
+    "crystal" : 6,
+    "gold" : -1000,
+}, 
+```
+- (VCMI 1.2) Alternative format that allows random selection of a resource type
+
+```js
+"resources": [
+    {
+        "list" : [ "wood", "ore" ],
+        "amount" : 10
+    },
+    {
+        "type" : "gold",
+        "amount" : 10
+    }
+],
+```
+
+### Experience
+- Can NOT be used as limiter
+- Can be used as reward to grant experience to hero
+
+```js
+"gainedExp" : 1000, 
+```
+
+### Hero Level
+- Can be used as limiter. Hero requires to have at least specified level
+- Can NOT be used as reward
+```js
+"minLevel" : 1,
+```
+
+### Hero Levelup
+- Can NOT be used as limiter
+- Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
+
+```js
+"gainedLevels" : 1,
+```
+
+### Mana Points
+- Can NOT be used as limiter
+- Can be used as reward, to give mana points to hero. Mana points may go above mana pool limit.
+- Can be used as costs, to take mana points to hero.
+
+```js
+"manaPoints": -10, 
+```
+- (VCMI 1.2) if giving mana points puts hero above mana pool limit, any overflow will be multiplied by specified percentage. If set to 0, mana will not go above mana pool limit.
+
+```js
+"manaOverflowFactor" : 50,
+```
+
+### Mana Percentage
+- Can NOT be used as limiter
+- Can be used to set hero mana level to specified percentage value, not restricted to mana pool limit (Magic Well, Mana Vortex)
+
+```js
+"manaPercentage": 200, 
+```
+
+### Movement Points
+- Can NOT be used as limiter
+- Can be used as reward, to give movement points to hero. Movement points may go above mana pool limit.
+
+```js
+"movePoints": 200,
+```
+    
+### Movement Percentage
+- Can NOT be used as limiter
+- Can be used to set hero movement points level to specified percentage value. Value of 0 will take away any remaining movement points
+
+```js
+"movePercentage": 50,
+```
+
+### Primary Skills
+- Can be used as limiter, hero must have primary skill at least at specified level
+- Can be used as reward, to increase hero primary skills by selected value
+
+```js
+"primary": {
+    "attack" : 1
+},
+```
+    
+### Secondary Skills
+- Can be used as limiter, hero must have secondary skill at least at specified level
+- Can be used as reward, to grant secondary skills to hero
+- If hero already has specified skill, the skills will be leveled up specified number of times
+- If hero does not have selected skill and have free skill slots, he will receive skill at specified level
+- Possible values: 1 (basic), 2 (advanced), 3 (expert)
+
+```js
+"secondary": {
+    "wisdom" : 1
+},
+```
+
+### Bonus System
+- (VCMI 1.2) Can be used as reward, to grant bonus to player
+
+```js
+"bonus" : {
+    // TODO: describe
+},
+```
+
+### Artifacts
+- Can be used as limiter, hero must have artifact either equipped or in backpack
+- Can be used as reward, to give new artifact to a hero
+
+```js
+"artifacts": [
+    "ribCage"
+],
+```
+- Alternative format, random artifact generation
+- For artifact class possible values are "TREASURE", "MINOR", "MAJOR", "RELIC"
+- Artifact value range can be specified with min value and max value
+
+```js
+"artifacts": [
+    {
+        "class" : "TREASURE",
+        "minValue" : 5000,
+        "maxValue" : 10000
+    }
+],
+```
+    
+### Spells
+- Can NOT be used as limiter
+- Can be used as reward, to give new spell to a hero
+
+```js
+"spells": [
+    "magicArrow"
+],
+```
+
+- Alternative format, random spell selection
+- (VCMI 1.X) Spell can be selected from specifically selected school
+
+```js
+"spells": [
+    {
+        "level" : 1,
+        "school" : "fire",
+    }
+],
+```
+    
+### Creatures
+- Can NOT be used as limiter
+- Can be used as reward, to give new creatures to a hero
+- If hero does not have enough free slots, game will show selection dialog to pick troops to keep
+- It is possible to specify probabilty to receive upgraded creature
+```js
+"creatures" : [
+    {
+        "creature" : "archer",
+        "upgradeChance" : 30,
+        "amount" : 20,
+    }
+],
+```
