@@ -63,7 +63,7 @@
 // object reset period. Note that period is counted from game start and not from hero visit
 // reset duration of 7 will always reset object on new week & duration of 28 will reset on new month
 // if field is not present or set to 0 object will never reset
-// Note that object reset will only clear up list of visitors and will not reroll rewards
+// (1.1 bug) This object will only reset rewards counter and will NOT clear list of visiting heroes or players
 "resetDuration" : 7, 
 
 // determines who can revisit object before reset
