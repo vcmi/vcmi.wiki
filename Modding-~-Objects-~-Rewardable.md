@@ -61,15 +61,25 @@
     "appearChance" : {
     },
 
-    // Conditions to receive reward. Hero can only see this reward if he fulfils limiter
+    // Conditions to receive reward. Hero can only see this reward if he fulfills limiter
     "limiter" : {
-      // how many times this object can be visited before becoming empty (by player/hero/etc)
-      // set to 0 or omit this value for unlimited visits
-      "numOfGrants": 1 
       
-      // on which day of week this reward should be granted. 1 = first day of the week, 7 = last day
-      "dayOfWeek" : 0 
-      
+      // additional list of conditions. Limiter will be valid if any of these conditions are true
+      "anyOf" : [
+        {
+          // See "Configurable Properties" section for additiona parameters
+          <additional properties>
+        }
+      ]
+
+      // additional list of conditions. Limiter will be valid only if none of these conditions are true
+      "noneOf" : [
+        {
+          // See "Configurable Properties" section for additiona parameters
+          <additional properties>
+        }
+      ]
+
       // See "Configurable Properties" section for additiona parameters
       <additional properties>
     }
@@ -147,7 +157,14 @@ Unless stated othervice, all numbers in this section can be replaced with random
 ```
 
 In this case, actual value for minLevel will be picked randomly. Keep in mind, that all randomization is performed on map load and will not change during the game
-    
+
+### Current Day
+- Can only be used as limiter. To pass, current day of week should be equal to this value. 1 = first day of the week, 7 = last day
+
+```js
+"dayOfWeek" : 0 
+```
+      
 ### Resource
 - Can be used as limiter. To pass, player needs to have specified resources. Note that limiter will NOT take resources.
 - Can be used as reward to grant resources to player
