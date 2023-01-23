@@ -151,7 +151,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ### Resource
 - Can be used as limiter. To pass, player needs to have specified resources. Note that limiter will NOT take resources.
 - Can be used as reward to grant resources to player
-- Can be used as costs to take resources from player
+- If negative value is used as reward, it will be used as cost and take resources from player
 
 ```js
 "resources": {
@@ -200,7 +200,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ### Mana Points
 - Can NOT be used as limiter
 - Can be used as reward, to give mana points to hero. Mana points may go above mana pool limit.
-- Can be used as costs, to take mana points to hero.
+- If negative value is used as reward, it will be used as cost and take mana from player
 
 ```js
 "manaPoints": -10, 
