@@ -198,7 +198,8 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```
 
 ### Mana Points
-- Can NOT be used as limiter
+- (VCMI 1.1) Can NOT be used as limiter
+- (VCMI 1.2) Can be used as limiter. Hero must have at least specific mana amount
 - Can be used as reward, to give mana points to hero. Mana points may go above mana pool limit.
 - If negative value is used as reward, it will be used as cost and take mana from player
 
@@ -213,7 +214,8 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```
 
 ### Mana Percentage
-- Can NOT be used as limiter
+- (VCMI 1.1) Can NOT be used as limiter
+- (VCMI 1.2) Can be used as limiter. Hero must have at least specific mana percentage
 - Can be used to set hero mana level to specified percentage value, not restricted to mana pool limit (Magic Well, Mana Spring)
 
 ```js
