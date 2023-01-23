@@ -4,6 +4,7 @@
 - [Base object definition](#base-object-definition)
 - [Appear Chance definition](#appear-chance-definition)
 - [Configurable Properties](#configurable-properties)
+- - [Current Day](#current-day)
 - - [Resource](#resource)
 - - [Experience](#experience)
 - - [Hero Level](#hero-level)
