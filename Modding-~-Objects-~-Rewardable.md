@@ -121,10 +121,10 @@
 }
 ```
 ## Appear Chance definition
+This property describes chance for reward to be selected.
+When object is initialized on map load, game will roll a "dice" - random number in range 0-99, and pick all awards that have appear chance within selected number
+
 ```js
-    // Chance for reward to be selected. 
-    // When map is loaded, game will roll a random number in range 1-100 and pick
-    // all awards that have appear chance within selected number
     "appearChance": 
     {
       // (Advanced) rewards with different dice number will get different dice number
