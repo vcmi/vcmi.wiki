@@ -109,7 +109,7 @@
 // "hero",     - object can be visited if this hero has not visited it before
 // "player",   - object can be visited if this player has not visited it before
 // "bonus"     - object can be visited if hero no longer has bonus from this object (including any other object of the same type)
-// "unlimited" - no restriction on revisiting. Reset duration has no effect
+// "unlimited" - no restriction on revisiting.
 "visitMode" : "unlimited", 
 
 //determines way to select granted rewards if multiple options are available
