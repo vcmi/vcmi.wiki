@@ -141,13 +141,13 @@
 ```
 
 ## Configurable Properties
-Unless stated othervice, all number in this section can be replaced with random values, e.g.
+Unless stated othervice, all numbers in this section can be replaced with random values, e.g.
 ```js
 "minLevel" : { "min" : 5, "max" : 10 }
 ```
+
 In this case, actual value for minLevel will be picked randomly. Keep in mind, that all randomization is performed on map load and will not change during the game
     
-
 ### Resource
 - Can be used as limiter. To pass, player needs to have specified resources. Note that limiter will NOT take resources.
 - Can be used as reward to grant resources to player
@@ -205,6 +205,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```js
 "manaPoints": -10, 
 ```
+
 - (VCMI 1.2) if giving mana points puts hero above mana pool limit, any overflow will be multiplied by specified percentage. If set to 0, mana will not go above mana pool limit.
 
 ```js
@@ -213,7 +214,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 
 ### Mana Percentage
 - Can NOT be used as limiter
-- Can be used to set hero mana level to specified percentage value, not restricted to mana pool limit (Magic Well, Mana Vortex)
+- Can be used to set hero mana level to specified percentage value, not restricted to mana pool limit (Magic Well, Mana Spring)
 
 ```js
 "manaPercentage": 200, 
@@ -244,7 +245,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
     "attack" : 1
 },
 ```
-    
+
 ### Secondary Skills
 - Can be used as limiter, hero must have secondary skill at least at specified level
 - Can be used as reward, to grant secondary skills to hero
@@ -260,11 +261,18 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 
 ### Bonus System
 - (VCMI 1.2) Can be used as reward, to grant bonus to player
+- (VCMI 1.2) if present, MORALE and LUCK bonus will add corresponding image component to UI.
+- (VCMI 1.X) Description can be string or number of corresponding string from `arraytxt.txt`
 
 ```js
-"bonus" : {
-    // TODO: describe
-},
+"bonuses" : [
+    {
+        "type" : "MORALE", 
+        "val" : 1, 
+        "duration" : "ONE_BATTLE", 
+        "desription" : 94 
+    }
+]
 ```
 
 ### Artifacts
@@ -277,7 +285,8 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
     "ribCage"
 ],
 ```
-- Alternative format, random artifact generation
+
+- Alternative format, random artifact generation.
 - For artifact class possible values are "TREASURE", "MINOR", "MAJOR", "RELIC"
 - Artifact value range can be specified with min value and max value
 
