@@ -265,7 +265,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ### Hero Levelup
 - (VCMI 1.1) Can NOT be used as limiter
 - (VCMI 1.1) Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
-- (VCMI 1.2) Field has been removed in favor of `minLevel`
+- (VCMI 1.2) Field has been renamed to `heroLevel`
 
 ```js
 "gainedLevels" : 1,
