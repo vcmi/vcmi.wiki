@@ -232,23 +232,40 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```
 
 ### Experience
-- Can NOT be used as limiter
+- (VCMI 1.1) Can NOT be used as limiter
+- (VCMI 1.2) Can be used as limiter
 - Can be used as reward to grant experience to hero
 
 ```js
 "gainedExp" : 1000, 
 ```
 
+- (VCMI 1.2) Field has been renamed:
+
+
+```js
+"heroExperience" : 1000, 
+```
+
 ### Hero Level
 - Can be used as limiter. Hero requires to have at least specified level
-- Can NOT be used as reward
+- (VCMI 1.1) Can NOT be used as reward
+
 ```js
 "minLevel" : 1,
 ```
 
+- (VCMI 1.2) Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
+- (VCMI 1.2) Field has been renamed:
+
+```js
+"heroLevel" : 1,
+```
+
 ### Hero Levelup
-- Can NOT be used as limiter
-- Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
+- (VCMI 1.1) Can NOT be used as limiter
+- (VCMI 1.1) Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
+- (VCMI 1.2) Field has been removed in favor of `minLevel`
 
 ```js
 "gainedLevels" : 1,
@@ -298,6 +315,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ### Primary Skills
 - Can be used as limiter, hero must have primary skill at least at specified level
 - Can be used as reward, to increase hero primary skills by selected value
+- If reward value is negative, value will be used as cost, decreasing primary skill
 
 ```js
 "primary": {
@@ -360,7 +378,8 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```
     
 ### Spells
-- Can NOT be used as limiter
+- (VCMI 1.1) Can NOT be used as limiter
+- (VCMI 1.2) Can be used as limiter
 - Can be used as reward, to give new spell to a hero
 - (VCMI 1.2) Spells added as reward will be used for text substitution. First `%s` in text string will be replaced with spell name
 
@@ -383,7 +402,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```
     
 ### Creatures
-- Can NOT be used as limiter
+- Can be used as limiter
 - Can be used as reward, to give new creatures to a hero
 - If hero does not have enough free slots, game will show selection dialog to pick troops to keep
 - It is possible to specify probabilty to receive upgraded creature
