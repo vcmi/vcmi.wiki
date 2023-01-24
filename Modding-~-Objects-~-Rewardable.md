@@ -20,6 +20,7 @@
 - - [Artifacts](#artifacts)
 - - [Spells](#spells)
 - - [Creatures](#creatures)
+- - [Creatures Change](#creatures-change)
 
 ## Base object definition
 
@@ -379,4 +380,14 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
         "amount" : 20,
     }
 ],
+```
+
+### Creatures Change
+- (VCMI 1.2) Can NOT be used as limiter
+- (VCMI 1.2) Can be used as reward, to replace creatures in hero army. It is possible to use this parameter both for upgrades of creatures as well as for changing them into completely unrelated creature, e.g. similar to Skeleton Transformer
+
+```js
+"changeCreatures" : {
+    "cavalier" : "champion"
+}
 ```
