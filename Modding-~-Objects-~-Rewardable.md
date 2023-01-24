@@ -2,6 +2,7 @@
 - [Base object definition](#base-object-definition)
 - [Configurable object definition](#configurable-object-definition)
 - [Base object definition](#base-object-definition)
+- [Reset Parameters definition](#reset-parameters-definition)
 - [Appear Chance definition](#appear-chance-definition)
 - [Configurable Properties](#configurable-properties)
 - - [Current Day](#current-day)
@@ -116,6 +117,10 @@
 // (VCMI 1.2) This property has been removed in favor of more detailed "resetParameters" property
 "resetDuration" : 7, 
 
+// (VCMI 1.2) see Reset Parameters definition section
+"resetParameters" : {
+}
+
 // determines who can revisit object before reset
 // "once",     - object can only be visited once. First visitor takes it all.
 // "hero",     - object can be visited if this hero has not visited it before
@@ -132,6 +137,23 @@
 
 }
 ```
+
+## Reset Parameters definition
+(VCMI 1.2 only) 
+
+This property describes how object state should be reset. Objects without this field will never reset its state.
+- Period describes interval between object resets in day. Periods are counted from game start and not from hero visit, so reset duration of 7 will always reset object on new week & duration of 28 will always reset on new month.
+- If `visitors` is set to true, game will reset list of visitors (heroes and players) on start of new period, allowing revisits of objects with `visitMode` set to `once`, `hero`, or `player`. Objects with visit mode set to `bonus` are not affected. In order to allow revisit such objects use appropriate bonus duration (e.g. `ONE_DAY` or `ONE_WEEK`) instead.
+- If `rewards` is set to true, object will re-randomize its provided rewards, similar to such H3 objects as "Fountain of Fortune" or "Windmill"
+
+```js
+"resetParameters" : {
+    "period" : 7,
+    "visitors" : true,
+    "rewards" : true
+}
+```
+
 ## Appear Chance definition
 This property describes chance for reward to be selected.
 When object is initialized on map load, game will roll a "dice" - random number in range 0-99, and pick all awards that have appear chance within selected number
