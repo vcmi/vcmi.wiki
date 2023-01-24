@@ -101,11 +101,21 @@
 // Message that will be shown if there are no applicable awards
 "onEmptyMessage": "",
 
+// Alternatively, rewards for empty state:
+"onEmpty" : [
+    // TODO: document
+]
+
 // Message that will be shown if there are multiple selectable awards to choose from
 "onSelectMessage" : "",
 
 // Message that will be shown if this object has been already visited before
 "onVisitedMessage" : "{Warehouse of Crystal}\r\n\r\nThe owner of the storage is apologising: 'I am sorry Milord, no crystal here. Please, return next week!'",
+
+// Alternatively, rewards for visited state:
+"onVisited" : [
+    // TODO: document
+]
 
 // if true, then player can refuse from reward and don't select anything
 // Note that in this case object will not become "visited" and can still be revisited later
