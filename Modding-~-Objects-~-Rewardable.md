@@ -385,6 +385,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ### Creatures Change
 - (VCMI 1.2) Can NOT be used as limiter
 - (VCMI 1.2) Can be used as reward, to replace creatures in hero army. It is possible to use this parameter both for upgrades of creatures as well as for changing them into completely unrelated creature, e.g. similar to Skeleton Transformer
+- (VCMI 1.2) This parameter will not change creatures given by `creatures` parameter on the same visit
 
 ```js
 "changeCreatures" : {
