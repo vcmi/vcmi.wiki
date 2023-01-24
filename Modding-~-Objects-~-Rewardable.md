@@ -112,7 +112,8 @@
 // object reset period. Note that period is counted from game start and not from hero visit
 // reset duration of 7 will always reset object on new week & duration of 28 will reset on new month
 // if field is not present or set to 0 object will never reset
-// (1.1 bug) This object will only reset rewards counter and will NOT clear list of visiting heroes or players
+// (VCMI 1.1 bug) This object will only reset rewards counter and will NOT clear list of visiting heroes or players
+// (VCMI 1.2) This property has been removed in favor of more detailed "resetParameters" property
 "resetDuration" : 7, 
 
 // determines who can revisit object before reset
