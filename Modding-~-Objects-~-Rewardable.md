@@ -188,7 +188,13 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ```js
 "dayOfWeek" : 0 
 ```
-      
+
+- (VCMI 1.2) Can only be used as limiter. To pass, number of days since game started must be at equal or greater than this value
+
+```js
+"daysPassed" : 8
+```
+
 ### Resource
 - Can be used as limiter. To pass, player needs to have specified resources. Note that limiter will NOT take resources.
 - Can be used as reward to grant resources to player
