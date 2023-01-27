@@ -23,12 +23,12 @@
 - - [Creatures Change](#creatures-change)
 
 ## Base object definition
-
+Rewardable object is defined similarly to other objects, with key difference being `handler`. This field must be set to `"handler" : "configurable" in order for vcmi to use this mode.
 ```js
 {
   "baseObjectName" : {
     "name" : "Object name",
-    "handler" : "configurable", //THE KEY PROPERTY: means that object has constomizable rewards
+    "handler" : "configurable", 
     "types" : {
       "objectName" : 
       {
@@ -102,8 +102,8 @@
 "onEmptyMessage": "",
 
 // Alternatively, rewards for empty state:
+// Format is identical to "rewards" section, allowing to fine-tune behavior in this case, including giving awards or different messages to explain why object is "empty". For example, Tree of Knowledge will give different messages depending on whether it asks for gold or crystals
 "onEmpty" : [
-    // TODO: document
 ]
 
 // Message that will be shown if there are multiple selectable awards to choose from
@@ -113,8 +113,8 @@
 "onVisitedMessage" : "{Warehouse of Crystal}\r\n\r\nThe owner of the storage is apologising: 'I am sorry Milord, no crystal here. Please, return next week!'",
 
 // Alternatively, rewards for visited state:
+// Format is identical to "rewards" section, allowing to fine-tune behavior of already visited object, including potentially giving bonuses to player, e.g. Warrior's Tomb give -3 morale for visiting such object.
 "onVisited" : [
-    // TODO: document
 ]
 
 // if true, then player can refuse from reward and don't select anything
