@@ -187,7 +187,8 @@ When object is initialized on map load, game will roll a "dice" - random number 
 ## Configurable Properties
 Unless stated othervice, all numbers in this section can be replaced with random values, e.g.
 ```js
-"minLevel" : { "min" : 5, "max" : 10 }
+"minLevel" : { "min" : 5, "max" : 10 } // select random number between 5-10, including both 5 & 10
+"minLevel" : [ 2, 4, 6, 8, 10] // (VCMI 1.2) select random number out of provided list, with equal chance for each
 ```
 
 In this case, actual value for minLevel will be picked randomly. Keep in mind, that all randomization is performed on map load and will not change during the game
