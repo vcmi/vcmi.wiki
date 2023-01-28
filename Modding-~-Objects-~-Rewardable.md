@@ -340,6 +340,7 @@ In this case, actual value for minLevel will be picked randomly. Keep in mind, t
 ### Bonus System
 - (VCMI 1.2) Can be used as reward, to grant bonus to player
 - (VCMI 1.2) if present, MORALE and LUCK bonus will add corresponding image component to UI.
+- (VCMI 1.2) Note that unlike most values, parameter of bonuses can NOT be randomized
 - (VCMI 1.X) Description can be string or number of corresponding string from `arraytxt.txt`
 
 ```js
