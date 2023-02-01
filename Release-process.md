@@ -11,7 +11,7 @@ Assuming that all features planned to be released are implemented in `develop` b
 2. Merge `develop` branch into `beta` branch. 
 3. Bump vcmi version on `develop` branch
 4. Bump version for linux on `develop` branch
-> Further it's assumed that stabilisation is completed. Stabilization process is omitted in this check list.
+### Further it's assumed that stabilisation is completed. Stabilization process is omitted in this check list.
 5. Update [release notes](https://github.com/vcmi/vcmi/blob/beta/ChangeLog)
 6. Create draft release page with release notes, specify `1.x.0` as tag for `master` after publishing
 7. Define planned release date
@@ -20,7 +20,7 @@ Assuming that all features planned to be released are implemented in `develop` b
 10. Prepare pull request for [vcmi-updates](https://github.com/vcmi/vcmi-updates)
 11. Prepare pull request for [vcmi mods repository](https://github.com/vcmi/vcmi-mods-repository)
     - There should be moving mods from `beta.json` into `github.json`
-> Next items shall be done at release date
+### Next items shall be done at release date
 13. Check that all items from milestone `Release 1.x` completed
 12. Merge pull request from item 7
 13. Merge `beta` into `master`
