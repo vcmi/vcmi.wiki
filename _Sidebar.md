@@ -1,6 +1,15 @@
 ### [Roadmap](https://github.com/vcmi/vcmi/wiki/Roadmap)
+### [Privacy policy](https://github.com/vcmi/vcmi/wiki/VCMI-App-Privacy-Policy)
+### Testing
+* [Cheat codes](https://github.com/vcmi/vcmi/wiki/Cheat-Codes)
+* [Client commands](https://github.com/vcmi/vcmi/wiki/Client-commands)
+### Modding
+* [Rewardable objects](https://github.com/vcmi/vcmi/wiki/Modding-~-Objects-~-Rewardable)
+* [Translations](https://github.com/vcmi/vcmi/wiki/Translations)
 ### Development
+* [Build on Windows](https://github.com/vcmi/vcmi/wiki/Get-started-with-building-VCMI-on-Windows)
 * [Release process](https://github.com/vcmi/vcmi/wiki/Release-process)
+* [Ubuntu PPA](https://github.com/vcmi/vcmi/wiki/Ubuntu-PPA)
 * [Conan](https://github.com/vcmi/vcmi/wiki/Conan)
 ### [Map editor](https://github.com/vcmi/vcmi/wiki/Map-editor)
 * [Quick guide](https://github.com/vcmi/vcmi/wiki/Map-editor-quick-guide)
