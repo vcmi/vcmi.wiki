@@ -23,7 +23,7 @@
 - - [Creatures Change](#creatures-change)
 
 ## Base object definition
-Rewardable object is defined similarly to other objects, with key difference being `handler`. This field must be set to `"handler" : "configurable" in order for vcmi to use this mode.
+Rewardable object is defined similarly to other objects, with key difference being `handler`. This field must be set to `"handler" : "configurable"` in order for vcmi to use this mode.
 ```js
 {
   "baseObjectName" : {
@@ -191,7 +191,9 @@ Unless stated othervice, all numbers in this section can be replaced with random
 "minLevel" : [ 2, 4, 6, 8, 10] // (VCMI 1.2) select random number out of provided list, with equal chance for each
 ```
 
-In this case, actual value for minLevel will be picked randomly. Keep in mind, that all randomization is performed on map load and will not change during the game
+In this case, actual value for minLevel will be picked randomly. 
+(VCMI 1.1) Keep in mind, that all randomization is performed on map load and will not change during the game
+(VCMI 1.2) Keep in mind, that all randomization is performed on map load and on reset (only if `rewards` field in `resetParameter` was set).
 
 ### Current Day
 - Can only be used as limiter. To pass, current day of week should be equal to this value. 1 = first day of the week, 7 = last day
