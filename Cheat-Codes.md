@@ -1,29 +1,29 @@
-
-
 # VCMI cheat codes that can be used within in-game chat
 > _Note: All cheat codes can be applied for:_  
 >  -_current player_ - `no arguments`  
 >  -_specific players_ - `red`/`blue`/`ai`  
 >  -_all players_ - `all`  
 
-`vcmiistari`- give a spell book, all spells and 999 mana (to currently selected hero)  
-`vcminoldor` - give ballista, ammo cart and first aid tent  
-`vcmiforgeofnoldorking` - give all artifacts, except spell book, spell scrolls and war machines. Artifacts added via mods included  
+`vcmiistari` or `vcmispells` - give a spell book, all spells and 999 mana (to currently selected hero)  
+`vcminoldor` or `vcmimachines` - give ballista, ammo cart and first aid tent  
+`vcmiforgeofnoldorking` or `vcmiartifacts` - give all artifacts, except spell book, spell scrolls and war machines. Artifacts added via mods included  
   
-`vcmiainur`- give 5 Archangels in every empty slot (to currently selected hero)  
-`vcmiangband` - give 10 black knight in every empty slot  
-`vcmiglaurung` - give 5000 crystal dragons in every empty slot  
+`vcmiainur` or `vcmiarchangel` - give 5 Archangels in every empty slot (to currently selected hero)  
+`vcmiangband` or `vcmiblackknight` - give 10 black knight in every empty slot  
+`vcmiglaurung` or `vcmicrystal` - give 5000 crystal dragons in every empty slot  
+`vcmiazure` - give 5000 azure dragons in every empty slot  
+`vcmifaerie` - give 5000 faerie dragons in every empty slot  
   
-`vcminahar` - give 1000000 movement points and free ship boarding for 1 day  
-`vcmiformenos` - give resources (100000 gold, 100 of wood, ore and rare resources)  
-`vcmiarmenelos` - build all buildings in currently selected town  
+`vcminahar` or `vcmimove` - give 1000000 movement points and free ship boarding for 1 day  
+`vcmiformenos` or `vcmiresources` - give resources (100000 gold, 100 of wood, ore and rare resources)  
+`vcmiarmenelos` or `vcmibuild` - build all buildings in currently selected town  
   
-`vcmieagles` - reveal Fog of War  
-`vcmiungoliant` - conceal Fog of War  
+`vcmieagles` or `vcmimap` - reveal Fog of War  
+`vcmiungoliant` or `vcmihidemap` - conceal Fog of War  
   
-`vcmiglorfindel` - advance currently selected hero to the next level  
-`vcmisilmaril` - player wins  
-`vcmimelkor` - player loses  
+`vcmiglorfindel` or `vcmilevel` - advance currently selected hero to the next level  
+`vcmisilmaril` or `vcmiwin` - player wins  
+`vcmimelkor` or `vcmilose` - player loses  
   
 # Cheat code usage examples, beyond current player
 `vcmieagles blue` - reveal FoW only for blue player  
