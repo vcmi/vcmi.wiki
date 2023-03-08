@@ -31,9 +31,9 @@ Below a list of supported commands, with their arguments wrapped in `<>`
 -`onlyAI` - run without human player, all players will be _default AI_  
 -`headless` - run without GUI, implies `onlyAI` is set  
 -`showGrid` - display a square grid overlay on top of adventure map  
--`showBlock` - show blocked tiles on map. Requires image `data/blocked.png` present. (at the moment shows blocked tiles in fog of war as well)  
--`showVisit` - show visitable tiles on map. Requires image `data/visitable.png` present. (at the moment shows visitable tiles in fog of war as well)  
--`hideSystemMessages` - suppres server messages in chat  
+-`showBlocked` - show blocked tiles on map  
+-`showVisitable` - show visitable tiles on map  
+-`hideSystemMessages` - suppress server messages in chat  
 
 #### Developer Commands
 `crash` - force a game crash. It is sometimes useful to generate memory dump file in certain situations, for example game freeze  
