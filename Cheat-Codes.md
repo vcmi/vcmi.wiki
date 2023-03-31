@@ -8,6 +8,7 @@
 `vcminoldor` or `vcmimachines` - give ballista, ammo cart and first aid tent  
 `vcmiforgeofnoldorking` or `vcmiartifacts` - give all artifacts, except spell book, spell scrolls and war machines. Artifacts added via mods included  
   
+`vcmiarmy <creatureID>` - gives 5000, 50k, 500k,... of the specified creature in every empty slot. EG: `vcmiarmy imp`  
 `vcmiainur` or `vcmiarchangel` - give 5 Archangels in every empty slot (to currently selected hero)  
 `vcmiangband` or `vcmiblackknight` - give 10 black knight in every empty slot  
 `vcmiglaurung` or `vcmicrystal` - give 5000 crystal dragons in every empty slot  
@@ -21,6 +22,7 @@
 `vcmieagles` or `vcmimap` - reveal Fog of War  
 `vcmiungoliant` or `vcmihidemap` - conceal Fog of War  
   
+`vcmiexp <quantity>` - give specified experience. EG: `vcmiexp 10000`  
 `vcmiglorfindel` or `vcmilevel` - advance currently selected hero to the next level  
 `vcmisilmaril` or `vcmiwin` - player wins  
 `vcmimelkor` or `vcmilose` - player loses  
