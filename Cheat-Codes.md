@@ -8,7 +8,7 @@
 `vcminoldor` or `vcmimachines` - give ballista, ammo cart and first aid tent  
 `vcmiforgeofnoldorking` or `vcmiartifacts` - give all artifacts, except spell book, spell scrolls and war machines. Artifacts added via mods included  
   
-`vcmiarmy <creatureID>` - gives 5000, 50k, 500k,... of the specified creature in every empty slot. EG: `vcmiarmy imp`  
+`vcmiarmy <creatureID>` - give 5000, 50k, 500k,... of the specified creature in every empty slot. EG: `vcmiarmy imp`  
 `vcmiainur` or `vcmiarchangel` - give 5 Archangels in every empty slot (to currently selected hero)  
 `vcmiangband` or `vcmiblackknight` - give 10 black knight in every empty slot  
 `vcmiglaurung` or `vcmicrystal` - give 5000 crystal dragons in every empty slot  
