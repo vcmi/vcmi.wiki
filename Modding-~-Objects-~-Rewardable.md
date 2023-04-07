@@ -229,7 +229,7 @@ In this case, actual value for minLevel will be picked randomly.
     },
     {
         "type" : "gold",
-        "amount" : 10
+        "amount" : 1000
     }
 ],
 ```
@@ -325,6 +325,8 @@ In this case, actual value for minLevel will be picked randomly.
     "attack" : 1
 },
 ```
+- Possible values: `"attack", "defence", "spellpower", "knowledge"`
+- (VCMI-1.3) `"random"` key can be used to change random primary skill
 
 ### Secondary Skills
 - Can be used as limiter, hero must have secondary skill at least at specified level
@@ -332,7 +334,32 @@ In this case, actual value for minLevel will be picked randomly.
 - If hero already has specified skill, the skills will be leveled up specified number of times
 - If hero does not have selected skill and have free skill slots, he will receive skill at specified level
 - Possible values: 1 (basic), 2 (advanced), 3 (expert)
-
+- (VCMI 1.3) Each secondary skill can be explicitly specified or randomly selected
+```js
+"secondary": [
+    {
+        // Specific skill
+        "type" : "wisdom",
+        "amount" : 1
+    },
+    {
+        // Skill will be selected randomly from the list
+        "anyOf" : ["airMagic", "waterMagic", "earthMagic", "fireMagic"],
+        "min" : 1,
+        "max" : 3
+    },
+    {
+        // Skill will be selected randomly from all allowed, expect those
+        "noneOf" : ["necromancy", "leadership"],
+        "amount" : 1
+    },
+    {
+        // Skill will be selected randomly from all allowed
+        "amount" : 3
+    }
+]
+```
+- (VCMI 1.2) deprecated format
 ```js
 "secondary": {
     "wisdom" : 1
