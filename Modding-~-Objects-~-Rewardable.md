@@ -319,14 +319,39 @@ In this case, actual value for minLevel will be picked randomly.
 - Can be used as limiter, hero must have primary skill at least at specified level
 - Can be used as reward, to increase hero primary skills by selected value
 - If reward value is negative, value will be used as cost, decreasing primary skill
-
+- (VCMI 1.3) Each primary skill can be explicitly specified or randomly selected
 ```js
-"primary": {
-    "attack" : 1
-},
+"primary": [
+    {
+        // Specific primary skill
+        "type" : "defence",
+        "amount" : 1
+    },
+    {
+        // Primary skill will be selected randomly from the list
+        "anyOf" : ["attack", "defence],
+        "min" : 1,
+        "max" : 3
+    },
+    {
+        // Primary skill will be selected randomly, expect those
+        "noneOf" : ["knowledge"],
+        "amount" : 1
+    },
+    {
+        // Primary skill will be selected randomly
+        "amount" : 3
+    }
+]
 ```
 - Possible values: `"attack", "defence", "spellpower", "knowledge"`
-- (VCMI-1.3) `"random"` key can be used to change random primary skill
+- (VCMI 1.2) Deprecated format
+```js
+"primary": {
+    "attack" : 1,
+    "spellpower": -1
+},
+```
 
 ### Secondary Skills
 - Can be used as limiter, hero must have secondary skill at least at specified level
