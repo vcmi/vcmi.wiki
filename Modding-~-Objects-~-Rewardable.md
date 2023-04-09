@@ -21,6 +21,7 @@
 - - [Spells](#spells)
 - - [Creatures](#creatures)
 - - [Creatures Change](#creatures-change)
+- - [Creatures Change](#creatures-change)
 
 ## Base object definition
 Rewardable object is defined similarly to other objects, with key difference being `handler`. This field must be set to `"handler" : "configurable"` in order for vcmi to use this mode.
@@ -88,10 +89,13 @@ Rewardable object is defined similarly to other objects, with key difference bei
     }
     
     // message that will be shown if this is the only available award
-    "message": "{Warehouse of Crystal}" 
+    "message": "{Warehouse of Crystal}"
 
-     // See "Configurable Properties" section for additiona parameters
-     <additional properties>
+    // (VCMI 1.2) object will be disappeared after taking reward is set to true
+    "removeObject": false
+
+    // See "Configurable Properties" section for additiona parameters
+    <additional properties>
   }
 ],
 
