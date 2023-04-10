@@ -135,7 +135,7 @@ If `startOptions` is `bonus`, bonus format may vary depending on its type.
   - `"resource"` has following attributes (fields):
     - `"type"`: resource type, one of `wood, ore, mercury, sulfur, crystal, gems, gold, common, rare`, where `common` is both wood and ore, `rare` means that bonus gives each rare resource
     - `"amount"`: amount of resources
-- `"hero"` can be specified as explicit hero name and as one of keywords: `strongest`, `generated`, `random`
+- `"hero"` can be specified as explicit hero name and as one of keywords: `strongest`, `generated`
 
 ### Crossover start option
 
@@ -153,8 +153,15 @@ If `startOptions` is `crossover`, heroes from specific scenario will be moved to
 ### Hero start option
 
 If `startOptions` is `hero`, hero can be chosen as a starting bonus. Bonus format is following
+```js
+{
+    "playerColor": 0,
+    "hero": "random"
+}
+```
+
 - `"playerColor"` from what player color heroes shall be taken. Possible values are `0: red, 1: blue, tan: 2, green: 3, orange: 4, purple: 5, teal: 6, pink: 7`
-- `"hero"` can be specified as explicit hero name and as one of keywords: `strongest`, `generated`, `random`
+- `"hero"` can be specified as explicit hero name and as one of keywords: `random`
 
 ## Regions description
 
