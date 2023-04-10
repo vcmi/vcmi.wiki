@@ -6,6 +6,7 @@
 ### Modding
 * [Rewardable objects](https://github.com/vcmi/vcmi/wiki/Modding-~-Objects-~-Rewardable)
 * [Translations](https://github.com/vcmi/vcmi/wiki/Translations)
+* [VCMI Campaign format](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format)
 ### Development
 * [Build on Windows](https://github.com/vcmi/vcmi/wiki/Get-started-with-building-VCMI-on-Windows)
 * [Release process](https://github.com/vcmi/vcmi/wiki/Release-process)
