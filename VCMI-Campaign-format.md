@@ -53,7 +53,7 @@ Scenario description looks like follow:
     "epilog": {},
     "heroKeeps": [],
     "keepCreatures": [],
-    "startOptions": "",
+    "startOptions": "none",
     "playerColor": 0,
     "bonuses": [ <see bonus description> ]
 }
@@ -88,13 +88,13 @@ Prolog and epilog properties are optional
 
 ## Start options and bonuses
 
-### None
+### None start option
 
 If `startOptions` is `none`, `bonuses` field will be ignored
 
-### Bonus
+### Bonus start option
 
-If `startOptions` is `none`, bonus format may vary depending on its type.
+If `startOptions` is `bonus`, bonus format may vary depending on its type.
 
 ```js
 {
@@ -106,13 +106,53 @@ If `startOptions` is `none`, bonus format may vary depending on its type.
 
 - `"what"` field defines bonus type. Possible values are: `spell, creature, building, artifact, scroll, primarySkill, secondarySkill, resource`
   - `"spell"` has following attributes (fields):
+    - `"hero"`: hero who will get spell (see below)
+    - `"type"`: spell type, string, e.g. "firewall"
   - `"creature"` has following attributes (fields):
+    - `"hero"`: hero who will get spell (see below)
+    - `"type"`: creature type, string, e.g. "pikeman"
+    - `"amount"`: amount of creatures
   - `"building"` has following attributes (fields):
+    - `"type"`: building type (string), e.g. "citadel" or "dwellingLvl1"
   - `"artifact"` has following attributes (fields):
+    - `"hero"`: hero who will get spell (see below)
+    - `"type"`: artifact type, string, e.g. "spellBook"
   - `"scroll"` has following attributes (fields):
+    - `"hero"`: hero who will get spell (see below)
+    - `"type"`: spell type in the scroll, string, e.g. "firewall"
   - `"primarySkill"` has following attributes (fields):
-  - `"primarySkill"` has following attributes (fields):
+    - `"hero"`: hero who will get spell (see below)
+    - `"attack"`: amount of attack gained
+    - `"defence"`: amount of defence gained
+    - `"spellpower"`: amount of spellpower gained
+    - `"knowledge"`: amount of knowledge gained
+  - `"secondarySkill"` has following attributes (fields):
+    - `"hero"`: hero who will get spell (see below)
+    - `"type"`: skill type, string, e.g. "logistics"
+    - `"amount"`: skill level, `1: beginner, 2: advanced, 3: expert`
+  - `"resource"` has following attributes (fields):
+    - `"type"`: resource type, one of `wood, ore, mercury, sulfur, crystal, gems, gold, common, rare`, where `common` is both wood and ore, `rare` means that bonus gives each rare resource
+    - `"amount"`: amount of resources
+- `"hero"` can be specified as explicit hero name and as one of keywords: `strongest`, `generated`, `random`
 
+### Crossover start option
+
+If `startOptions` is `crossover`, heroes from specific scenario will be moved to this scenario. Bonus format is following
+
+```js
+{
+    "playerColor": 0,
+    "scenario": 0
+},
+```
+- `"playerColor"` from what player color heroes shall be taken. Possible values are `0: red, 1: blue, tan: 2, green: 3, orange: 4, purple: 5, teal: 6, pink: 7`
+- `"scenario"` from which scenario heroes shall be taken. 0 means first scenario
+
+### Hero start option
+
+If `startOptions` is `hero`, hero can be chosen as a starting bonus. Bonus format is following
+- `"playerColor"` from what player color heroes shall be taken. Possible values are `0: red, 1: blue, tan: 2, green: 3, orange: 4, purple: 5, teal: 6, pink: 7`
+- `"hero"` can be specified as explicit hero name and as one of keywords: `strongest`, `generated`, `random`
 
 ## Regions description
 
