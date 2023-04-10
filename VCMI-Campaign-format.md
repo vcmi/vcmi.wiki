@@ -6,7 +6,7 @@ Campaigns shall have *.vcmp file extensions, but can be open with any text edito
 Basic structure of this file is here, each section is described in details below
 ```js
 {
-    "version" : 1, //see compatibility table
+    "version" : 1,
 
     <header properties>
 
@@ -23,6 +23,8 @@ Basic structure of this file is here, each section is described in details below
 }
 ```
 
+`"version"` defines version of campaign file. Larger versions should have more features and flexibility, but may not be supported by older VCMI engines. See [compatibility table](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#compatibility-table)
+
 # Header properties
 
 In header are parameters describing campaign properties
@@ -34,7 +36,7 @@ In header are parameters describing campaign properties
     "allowDifficultySelection": true, 
 ```
 
-- `"campaignId"` id of campaign region settings. Campaign regions are listed and described in file `campaign_regions.json`, so campaignId is an index of element from this document. See section campaign regions for more information
+- `"campaignId"` id of campaign region settings. Campaign regions are listed and described in file `campaign_regions.json`, so campaignId is an index of element from this document. See section [campaign regions](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#regions-description) for more information
 - `"name"` is a human readable title of campaign
 - `"description"` is a human readable description of campaign
 - `"allowDifficultySelection"` is a boolean field (`true`/`false`) which allows or disallows to choose difficulty before scenario start
@@ -64,14 +66,14 @@ Scenario description looks like follow:
 - `"color"` defines color id for the region. Possible values are `0: red, 1: blue, tan: 2, green: 3, orange: 4, purple: 5, teal: 6, pink: 7`
 - `"difficulty"` sets initial difficulty for this scenario. If `"allowDifficultySelection"`is defined for campaign, difficulty may be changed by player. Possible values are `0: pawn, 1: knight, 2: rook, 3: queen, 4: king`
 - `"regionText"` is a text which will be shown if player holds right button over region
-- `"prolog"`/`"epilog"` optional, defines prolog/epilog for scenario. See prolog/epilog section for more information
+- `"prolog"`/`"epilog"` optional, defines prolog/epilog for scenario. See [prolog/epilog](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#prologepilog) section for more information
 - `"heroKeeps"` defines what hero will carry to the next scenario. Can be specified one or several attributes from list `"experience", "primarySkill", "secondarySkill", "spells", "artifacts"`
 - `"keepCreatures"` array of creature types which hero will carry to the next scenario. Game identifiers are used to specify creature type.
 - `"startOptions"` defines what type of bonuses player may have. Possible values are `"none", "bonus", "crossover", "hero"`
-  - `none`: player starts scenario without bonuses
-  - `bonus`: player chooses one of the predefined bonuses
-  - `crossover`: player will start with hero from previous scenario
-  - `hero` : player will start scenario with specified hero
+  - `none`: player starts scenario without bonuses. [Description](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#none-start-option)
+  - `bonus`: player chooses one of the predefined bonuses. [Description](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#bonus-start-option)
+  - `crossover`: player will start with hero from previous scenario. [Description](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#crossover-start-option)
+  - `hero` : player will start scenario with specified hero. [Description](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#hero-start-option)
 - `"playerColor"` defines color id of flag which player will play for. Possible values are `0: red, 1: blue, tan: 2, green: 3, orange: 4, purple: 5, teal: 6, pink: 7`
 - "bonuses" array of possible bonus objects, format depends on `"startOptions"` parameter
 
