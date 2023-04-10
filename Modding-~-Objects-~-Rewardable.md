@@ -21,7 +21,7 @@
 - - [Spells](#spells)
 - - [Creatures](#creatures)
 - - [Creatures Change](#creatures-change)
-- - [Creatures Change](#creatures-change)
+- - [Spell cast](#spell-cast)
 
 ## Base object definition
 Rewardable object is defined similarly to other objects, with key difference being `handler`. This field must be set to `"handler" : "configurable"` in order for vcmi to use this mode.
@@ -484,5 +484,17 @@ In this case, actual value for minLevel will be picked randomly.
 ```js
 "changeCreatures" : {
     "cavalier" : "champion"
+}
+```
+
+### Spell cast
+- (VCMI 1.3) Can NOT be used as limiter
+- (VCMI 1.3) As reward, instantly casts adventure map spell for visiting hero. All checks for spell book, wisdom or presence of mana will be ignored. It's possible to specify school level at which spell will be casted. If it's necessary to reduce player's mana or do some checks, they shall be introduced as limiters and other rewards
+- School level possible values: 1 (basic), 2 (advanced), 3 (expert)
+
+```js
+"spellCast" : {
+    "spell" : "townPortal",
+    "schoolLevel": 3
 }
 ```
