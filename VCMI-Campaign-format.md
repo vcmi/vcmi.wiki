@@ -156,6 +156,21 @@ If `startOptions` is `hero`, hero can be chosen as a starting bonus. Bonus forma
 
 ## Regions description
 
+```js
+{
+    "prefix": "G3",
+    "color_suffix_length": 1,
+    "desc": [
+        { "infix": "A", "x": 289, "y": 376 },
+        { "infix": "B", "x": 60, "y": 147 },
+        { "infix": "C", "x": 131, "y": 202 }
+    ]
+},
+```
+
+- `"prefix"` used to identify all images related to campaign. In this example, background picture will be `G3_BG`
+- `"inflix"` ised to identify all images related to region. In this example, it will be pictures starting from `G3A_..., G3B_..., G3C_..."` 
+
 ## Compatibility table
 | Version | Min VCMI | Max VCMI | Description |
 |---------|----------|----------|-------------|
