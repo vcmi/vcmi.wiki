@@ -24,8 +24,6 @@ Should be done several days before planned release date
 - Create draft release page, specify `1.x.0` as tag for `master` after publishing
 - Prepare pull request with release update for web site https://github.com/vcmi/VCMI.eu
 - Prepare pull request for [vcmi-updates](https://github.com/vcmi/vcmi-updates)
-- Prepare pull request for [vcmi mods repository](https://github.com/vcmi/vcmi-mods-repository)
-- - There should be moving mods from `beta.json` into `github.json`
 
 ### Release publishing phase
 Should be done on release date
