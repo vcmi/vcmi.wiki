@@ -30,13 +30,13 @@ Basic structure of this file is here, each section is described in details below
 In header are parameters describing campaign properties
 ```js
     ...
-    "campaignId": 2,
+    "regions": {...},
     "name": "Campaign name",
     "description": "Campaign description",
     "allowDifficultySelection": true, 
 ```
 
-- `"campaignId"` id of campaign region settings. Campaign regions are listed and described in file `campaign_regions.json`, so campaignId is an index of element from this document. See section [campaign regions](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#regions-description) for more information
+- `"regions"` contains information about background and regions. See section [campaign regions](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format#regions-description) for more information
 - `"name"` is a human readable title of campaign
 - `"description"` is a human readable description of campaign
 - `"allowDifficultySelection"` is a boolean field (`true`/`false`) which allows or disallows to choose difficulty before scenario start
@@ -82,8 +82,8 @@ Scenario description looks like follow:
 Prolog and epilog properties are optional
 ```js
 {
-    "video": 2, //video id to show, defined as row from file CmpMovie.txt
-    "music": 4, //music id to play, defined as row from file CmpMusic.txt
+    "video": "NEUTRALA.smk", //video to show
+    "music": "musicFile.ogg", //music to play, should be located in music directory
     "text": "some long text" //text to be shown
 }
 ```
@@ -181,6 +181,7 @@ Predefined campaign regions are located in file `campaign_regions.json`
 
 - `"prefix"` used to identify all images related to campaign. In this example, background picture will be `G3_BG`
 - `"inflix"` ised to identify all images related to region. In this example, it will be pictures starting from `G3A_..., G3B_..., G3C_..."` 
+- `"color_suffix_length"` identifies suffix length for region colourful frames. 1 is used for `R, B, N, G, O, V, T, P`, value 2 is used for `Re, Bl, Br, Gr, Or, Vi, Te, Pi`
 
 ## Compatibility table
 | Version | Min VCMI | Max VCMI | Description |
