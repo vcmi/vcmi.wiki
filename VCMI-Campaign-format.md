@@ -1,7 +1,9 @@
 # Introduction
 
 Starting from version 1.3, VCMI supports its own campaign format.
-Campaigns shall have *.vcmp file extensions, but can be open with any text editor and represented by json.
+Campaigns have *.vcmp file format and it consists from campaign json and set of scenarios (can be both *.vmap and *.h3m)
+
+To start making campaign, create file named `00.json`. See also [Packing campaign](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format/#packing-campaign)
 
 Basic structure of this file is here, each section is described in details below
 ```js
@@ -183,7 +185,29 @@ Predefined campaign regions are located in file `campaign_regions.json`
 - `"inflix"` ised to identify all images related to region. In this example, it will be pictures starting from `G3A_..., G3B_..., G3C_..."` 
 - `"color_suffix_length"` identifies suffix length for region colourful frames. 1 is used for `R, B, N, G, O, V, T, P`, value 2 is used for `Re, Bl, Br, Gr, Or, Vi, Te, Pi`
 
-## Compatibility table
+# Packing campaign
+
+After campaign scenarios and campaign description are ready, you should pack them into *.vcmp file.
+This file is basically headless gz archive.
+
+Your campaign should be stored in some folder with json describing campaign information.
+Place all your scenarios inside same folder and enumerate their filenames, e.g `01.vmap`, '02.vmap', etc.
+```
+my-campaign/
+|-- 00.json
+|-- 01.vmap
+|-- 02.vmap
+|-- 03.vmap
+```
+
+If you use unix system, execute this command to pack your campaign:
+```
+gzip -c -n ./* >> my-campaign.vcmp
+```
+
+If you are using Windows system, try this https://gnuwin32.sourceforge.net/packages/gzip.htm
+
+# Compatibility table
 | Version | Min VCMI | Max VCMI | Description |
 |---------|----------|----------|-------------|
 | 1       | 1.3      |          | Initial release |
