@@ -5,6 +5,7 @@
 * [Client commands](https://github.com/vcmi/vcmi/wiki/Client-commands)
 ### Modding
 * [Rewardable objects](https://github.com/vcmi/vcmi/wiki/Modding-~-Objects-~-Rewardable)
+* [Markets](https://github.com/vcmi/vcmi/wiki/Markets)
 * [Translations](https://github.com/vcmi/vcmi/wiki/Translations)
 * [VCMI Campaign format](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format)
 ### Development
