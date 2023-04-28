@@ -35,8 +35,12 @@ Should be done on release date
 - Trigger builds for new release on Ubuntu PPA
 - Attach build artifacts for all platforms to release page
 - - Android build should be prepared manually from custom branch (master)
-- Publish release page
 - Merge prepared pull requests
+- Publish release page
+
+### After release publish
+
 - Close `Release 1.x` milestone
 - Write announcements in social networks
 - Merge `master` into `develop`
+- Update downloads counter in readme.md. See [example](https://github.com/vcmi/vcmi/pull/2091)
