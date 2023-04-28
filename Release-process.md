@@ -21,7 +21,7 @@ Should be done several days before planned release date
 
 - Update [release notes](https://github.com/vcmi/vcmi/blob/develop/ChangeLog.md)
 - Update release date for Linux packaging. See [example](https://github.com/vcmi/vcmi/pull/1258)
-- Update release date for Android packaging. See [example(https://github.com/vcmi/vcmi/pull/2090)
+- Update release date for Android packaging. See [example](https://github.com/vcmi/vcmi/pull/2090)
 - Create draft release page, specify `1.x.0` as tag for `master` after publishing
 - Prepare pull request with release update for web site https://github.com/vcmi/VCMI.eu
 - Prepare pull request for [vcmi-updates](https://github.com/vcmi/vcmi-updates)
