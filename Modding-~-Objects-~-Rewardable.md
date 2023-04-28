@@ -9,7 +9,6 @@
 - - [Resource](#resource)
 - - [Experience](#experience)
 - - [Hero Level](#hero-level)
-- - [Hero Levelup](#hero-levelup)
 - - [Mana Points](#mana-points)
 - - [Mana Percentage](#mana-percentage)
 - - [Movement Points](#movement-points)
@@ -128,7 +127,6 @@ Rewardable object is defined similarly to other objects, with key difference bei
 // object reset period. Note that period is counted from game start and not from hero visit
 // reset duration of 7 will always reset object on new week & duration of 28 will reset on new month
 // if field is not present or set to 0 object will never reset
-// (VCMI 1.1 bug) This object will only reset rewards counter and will NOT clear list of visiting heroes or players
 // (VCMI 1.2) This property has been removed in favor of more detailed "resetParameters" property
 "resetDuration" : 7, 
 
@@ -196,7 +194,6 @@ Unless stated othervice, all numbers in this section can be replaced with random
 ```
 
 In this case, actual value for minLevel will be picked randomly. 
-(VCMI 1.1) Keep in mind, that all randomization is performed on map load and will not change during the game
 (VCMI 1.2) Keep in mind, that all randomization is performed on map load and on reset (only if `rewards` field in `resetParameter` was set).
 
 ### Current Day
@@ -239,16 +236,8 @@ In this case, actual value for minLevel will be picked randomly.
 ```
 
 ### Experience
-- (VCMI 1.1) Can NOT be used as limiter
 - (VCMI 1.2) Can be used as limiter
 - Can be used as reward to grant experience to hero
-
-```js
-"gainedExp" : 1000, 
-```
-
-- (VCMI 1.2) Field has been renamed:
-
 
 ```js
 "heroExperience" : 1000, 
@@ -256,30 +245,13 @@ In this case, actual value for minLevel will be picked randomly.
 
 ### Hero Level
 - Can be used as limiter. Hero requires to have at least specified level
-- (VCMI 1.1) Can NOT be used as reward
-
-```js
-"minLevel" : 1,
-```
-
 - (VCMI 1.2) Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
-- (VCMI 1.2) Field has been renamed:
 
 ```js
 "heroLevel" : 1,
 ```
 
-### Hero Levelup
-- (VCMI 1.1) Can NOT be used as limiter
-- (VCMI 1.1) Can be used as reward, will grant hero experience amount equal to the difference between the hero's next level and current level (Tree of Knowledge)
-- (VCMI 1.2) Field has been renamed to `heroLevel`
-
-```js
-"gainedLevels" : 1,
-```
-
 ### Mana Points
-- (VCMI 1.1) Can NOT be used as limiter
 - (VCMI 1.2) Can be used as limiter. Hero must have at least specific mana amount
 - Can be used as reward, to give mana points to hero. Mana points may go above mana pool limit.
 - If negative value is used as reward, it will be used as cost and take mana from player
@@ -295,7 +267,6 @@ In this case, actual value for minLevel will be picked randomly.
 ```
 
 ### Mana Percentage
-- (VCMI 1.1) Can NOT be used as limiter
 - (VCMI 1.2) Can be used as limiter. Hero must have at least specific mana percentage
 - Can be used to set hero mana level to specified percentage value, not restricted to mana pool limit (Magic Well, Mana Spring)
 
@@ -438,7 +409,6 @@ In this case, actual value for minLevel will be picked randomly.
 ```
     
 ### Spells
-- (VCMI 1.1) Can NOT be used as limiter
 - (VCMI 1.2) Can be used as limiter
 - Can be used as reward, to give new spell to a hero
 - (VCMI 1.2) Spells added as reward will be used for text substitution. First `%s` in text string will be replaced with spell name
