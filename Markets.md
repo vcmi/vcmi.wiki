@@ -17,7 +17,7 @@ Here is schema describing such object
 			"modes": ["resource-skill"], //modes available for market
 			"offer": ["navigation"], //optional parameter - specific items, must be presented on market
 			"title": "Seafaring Academy", //optional parameter - title for market window
-			"efficacy": 5, //market exchange rate, equivalent to amount of markets of certain type owning by player
+			"efficiency": 5, //market exchange rate, equivalent to amount of markets of certain type owning by player
 			"speech": "", //optional parameter - extra message showing on market
 
 			"templates" : {
