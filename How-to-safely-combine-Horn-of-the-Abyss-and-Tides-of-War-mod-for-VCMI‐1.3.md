@@ -10,7 +10,7 @@ Because Horn of the Abyss and Tides of War expansions change Conflux townscreen 
 
 3. If you want to play Horn of the Abyss mod **and** Tides of War mod **without** HotA's balance changes (maybe you don't like it), correct launcher settings are:
 
-![image](https://github.com/vcmi/vcmi/assets/29593042/a5f460ae-0753-483b-864f-f327cf4c4fa5)
+![image](https://github.com/vcmi/vcmi/assets/29593042/01da1b8a-6547-4843-99b5-576017ea45f0)
 
 4. Full HotA and ToW compatibility is provided by 'all green' line (except HotA and ToW main menu submods - they can be enabled/disabled anytime).
 
