@@ -180,6 +180,7 @@ We also want to have label on the top of this combo box showing which element is
 ```
 
 With that we already have desired layout with all elements shown by default, but we also need to add elements with timer modes into drop-down list:
+
 <img width="236" alt="Снимок экрана 2023-08-30 в 15 34 47" src="https://github.com/vcmi/vcmi/assets/9308612/f515f54e-94e1-4650-88e4-721e00c22e0d">
 
 First of all, add images to `content/sprites/` folder: `List2Bk.bmp` for drop-down background and `List10Sl.bmp` for element highlighting.
