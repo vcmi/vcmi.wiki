@@ -438,8 +438,11 @@ Configurable object has following structure:
 ```
 
 `items` - array of widgets to be created. Widgets are created in sequentially in same order as they described.
+
 `variables` - variables, which can be used by object. Meaningful variable names are predefined for each object
+
 `customTypes` - description of custom widgets, which can be used for this object, see [Custom widgets](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#custom-widgets)
+
 `library` - same as above, but custom widgets are described in separate json, this parameter should contain path to library json is specified
 
 ## Basic widgets
@@ -447,38 +450,55 @@ Configurable object has following structure:
 ### Label
 
 `"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+
 `"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+
 `"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+
 `"text"`: [text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text),
+
 `"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
 
 ### Multi-line label
 
 `"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+
 `"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+
 `"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+
 `"text"`: [text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text),
+
 `"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
 `"rect"`: [rect](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#rect) //text area
+
 `"adoptHeight": bool` //if true, text area height will be adopted automatically based on content
 
 ### Label group
 
 `"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+
 `"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+
 `"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+
 `"items": []` array of elements
 
 **Label group item**
 
 `"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
 `"text"`: [text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text),
 
 ### Picture
 
 `"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
 `"image": string`, specify filename
+
 `"visible": bool`, optional
+
 `"playerColored", bool`, optional, if true will be colorised to current player
 
 ### Image
@@ -486,8 +506,11 @@ Configurable object has following structure:
 Use to show single frame from animation
 
 `"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
 `"image": string`, specify filename
+
 `"group": integer` optional, specify animation group
+
 `"frame": integer` optional, specify animation frame
 
 ### Texture
@@ -495,24 +518,52 @@ Use to show single frame from animation
 Filling area with texture
 
 `"image": string`, specify filename
+
 `"rect"`: [rect](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#rect)
 
 ### Animation
 
 `"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
 `"image": string`, specify filename
+
 `"repeat": bool`, play only once or repeat animation
+
 `"group": integer` optional, specify animation group
+
 `"alpha": integer` optional, specify alpha opacity
+
 `"callback": string` optional, callback to be called after animation complete
+
 `"frames": []` optional, array of frame ranges to show
 
 **Frame range**
 
 `"start": integer`, first frame
+
 `"end": integer`, last frame
 
 ### [VCMI-1.4] Text input
+
+`"rect"`: [rect](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#rect)
+
+`"backgroundOffset": [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
+`"background": string`, specify filename
+
+`"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+
+`"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+
+`"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+
+`"text": string` optional, default text. Translations are not supported 
+
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
+`"help"`: [hint](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#hint-text)
+
+`"callback": string` optional, callback to be called on text changed
 
 ### Button
 
