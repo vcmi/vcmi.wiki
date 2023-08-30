@@ -84,28 +84,28 @@ Let's find first element, which is label
 
 And modify it a bit
 ```json
-		{
-			"name": "labelTimer", //add name, only for convenience
-			"type": "label",
-			"font": "small",
-			"alignment": "center",
-			"color": "yellow",
-			"text": "vcmi.optionsTab.widgets.labelTimer", //replace text
-			"position": {"x": 104, "y": 542} //move to the left
-		},
+{
+	"name": "labelTimer", //add name, only for convenience
+	"type": "label",
+	"font": "small",
+	"alignment": "center",
+	"color": "yellow",
+	"text": "vcmi.optionsTab.widgets.labelTimer", //replace text
+	"position": {"x": 104, "y": 542} //move to the left
+},
 ```
 
 But we also need proper background image for this label. Add image widget BEFORE labelTimer widget:
 ```json
-		{
-			"type": "picture",
-			"image": "RmgTTBk",
-			"position": {"x": 54, "y": 532}
-		},
-		{
-			"name": "labelTimer", //add name, only for convenience
-			...
-		},
+{
+	"type": "picture",
+	"image": "RmgTTBk",
+	"position": {"x": 54, "y": 532}
+},
+{
+	"name": "labelTimer", //add name, only for convenience
+	...
+},
 ```
 In order to make it work, add file `RmgTTBk.bmp` to `content/sprites/`
 
@@ -139,16 +139,16 @@ Thus we created file with animation, containing single frame which can be used f
 Let's add one more element after `//timer` comment:
 
 ```json
-		...
-		//timer
-		{
-			"name": "timerModeSwitch",  //this is important to name it timerModeSwitch, because VCMI binds behavior to element called this way
-			"type": "comboBox",
-			"image": "DrDoCoBk",
-			"position": {"x": 158, "y": 532},
-			"imageOrder": [0, 0, 0, 0],
-			"dropDown": {}, //here will be defined elements to be shown in drop down list
-		},
+...
+//timer
+{
+	"name": "timerModeSwitch",  //this is important to name it timerModeSwitch, because VCMI binds behavior to element called this way
+	"type": "comboBox",
+	"image": "DrDoCoBk",
+	"position": {"x": 158, "y": 532},
+	"imageOrder": [0, 0, 0, 0],
+	"dropDown": {}, //here will be defined elements to be shown in drop down list
+},
 ```
 
 `imageOrder` helps VCMI to understand, which frame from animation to use in normal, pressed, blocked and highlighted states. In our case they will be same and we use 0 frame from `DrDoCoBk` animation.
@@ -156,27 +156,27 @@ Let's add one more element after `//timer` comment:
 We also want to have label on the top of this combo box showing which element is selected. You need to add `items` array, where additional elements can be specified, label in our case:
 
 ```json
-		...
-		//timer
+...
+//timer
+{
+	"name": "timerModeSwitch",
+	"type": "comboBox",
+	"image": "DrDoCoBk",
+	"position": {"x": 158, "y": 532},
+	"imageOrder": [0, 0, 0, 0],
+	"dropDown": {}, //here will be defined elements to be shown in drop down list
+	"items":
+	[
 		{
-			"name": "timerModeSwitch",
-			"type": "comboBox",
-			"image": "DrDoCoBk",
-			"position": {"x": 158, "y": 532},
-			"imageOrder": [0, 0, 0, 0],
-			"dropDown": {}, //here will be defined elements to be shown in drop down list
-			"items":
-			[
-				{
-					"name": "timer",
-					"type": "label",
-					"font": "small",
-					"alignment": "left",
-					"color": "yellow",
-					"text": "vcmi.optionsTab.widgets.timerModeSwitch.classic" //default value for timer label
-				}
-			]
-		},
+			"name": "timer",
+			"type": "label",
+			"font": "small",
+			"alignment": "left",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.widgets.timerModeSwitch.classic" //default value for timer label
+		}
+	]
+},
 ```
 
 With that we already have desired layout with all elements shown by default, but we also need to add elements with timer modes into drop-down list:
@@ -188,78 +188,78 @@ First of all, add images to `content/sprites/` folder: `List2Bk.bmp` for drop-do
 Now specify items inside `dropDown` field
 
 ```json
-			"dropDown":
-			{
-				"items":
-				[
-					{
-						"name": "background",
-						"type": "picture",
-						"image": "List2Bk",
-						"position": {"x": 0, "y": -52} //negative value because our drop-down shall open in the top direction
-					},
+"dropDown":
+{
+	"items":
+	[
+		{
+			"name": "background",
+			"type": "picture",
+			"image": "List2Bk",
+			"position": {"x": 0, "y": -52} //negative value because our drop-down shall open in the top direction
+		},
 
-					{
-						"name": "slider", //let's add slider if we have more elements in future
-						"type": "slider",
-						"position": {"x": 212, "y": -52},
-						"size": 52,
-						"style": "blue",
-						"itemsVisible": 2, //we show only two elements
-						"itemsTotal": 0,
-						"selected": 0,
-						"orientation": "vertical",
-						"callback": "sliderMove" //callback predefined for drop-down menu to control which elements to show
-					},
+		{
+			"name": "slider", //let's add slider if we have more elements in future
+			"type": "slider",
+			"position": {"x": 212, "y": -52},
+			"size": 52,
+			"style": "blue",
+			"itemsVisible": 2, //we show only two elements
+			"itemsTotal": 0,
+			"selected": 0,
+			"orientation": "vertical",
+			"callback": "sliderMove" //callback predefined for drop-down menu to control which elements to show
+		},
 
-					//now list elements
-					{ //classic timer
-						"type": "item", //this is special type for drop-down elements
-						"position": {"x": 0, "y": -52},
-						"items": //each element may have several elements
-						[
-							{
-								"type": "label", 
-								"name": "labelName",
-								"font": "small",
-								"alignment": "left",
-								"color": "white",
-								"position": {"x": 4, "y": 0},
-								"text": "vcmi.optionsTab.widgets.timerModeSwitch.classic"
-							},
-							{
-								"type": "picture",
-								"name": "hoverImage", //"hoverImage" is a key word, helping VCMI to understand which element to show when cursor hovers element
-								"visible": false, //invisible by default
-								"image": "List10Sl"
-							}
-						]
-					},
-					
-					{ //chess timer
-						"type": "item",
-						"position": {"x": 0, "y": -27},
-						"items":
-						[
-							{
-								"type": "label",
-								"name": "labelName",
-								"font": "small",
-								"alignment": "left",
-								"color": "white",
-								"position": {"x": 4, "y": 0},
-								"text": "vcmi.optionsTab.widgets.timerModeSwitch.chess"
-							},
-							{
-								"type": "picture",
-								"name": "hoverImage",
-								"visible": false,
-								"image": "List10Sl"
-							}
-						]
-					},
-				]
-			},
+		//now list elements
+		{ //classic timer
+			"type": "item", //this is special type for drop-down elements
+			"position": {"x": 0, "y": -52},
+			"items": //each element may have several elements
+			[
+				{
+					"type": "label", 
+					"name": "labelName",
+					"font": "small",
+					"alignment": "left",
+					"color": "white",
+					"position": {"x": 4, "y": 0},
+					"text": "vcmi.optionsTab.widgets.timerModeSwitch.classic"
+				},
+				{
+					"type": "picture",
+					"name": "hoverImage", //"hoverImage" is a key word, helping VCMI to understand which element to show when cursor hovers element
+					"visible": false, //invisible by default
+					"image": "List10Sl"
+				}
+			]
+		},
+
+		{ //chess timer
+			"type": "item",
+			"position": {"x": 0, "y": -27},
+			"items":
+			[
+				{
+					"type": "label",
+					"name": "labelName",
+					"font": "small",
+					"alignment": "left",
+					"color": "white",
+					"position": {"x": 4, "y": 0},
+					"text": "vcmi.optionsTab.widgets.timerModeSwitch.chess"
+				},
+				{
+					"type": "picture",
+					"name": "hoverImage",
+					"visible": false,
+					"image": "List10Sl"
+				}
+			]
+		},
+	]
+},
 ```
 
 Now we can press drop-down menu and even select elements.
@@ -271,27 +271,27 @@ Let's hide elements, related to classic timer when chess timer is selected and s
 
 To do that, find `"variables"` part inside `optionsTab.json` and add there `"timers"` array, containing 2 elements:
 ```json
-	"variables":
-	{
-		"timers":
-		[
-			{ //variables used if first element is chosen
-				"text": "vcmi.optionsTab.widgets.timerModeSwitch.classic",
-				"showWidgets": ["labelTurnDurationValue", "sliderTurnDuration"],
-				"hideWidgets": [],
-			},
+"variables":
+{
+	"timers":
+	[
+		{ //variables used if first element is chosen
+			"text": "vcmi.optionsTab.widgets.timerModeSwitch.classic",
+			"showWidgets": ["labelTurnDurationValue", "sliderTurnDuration"],
+			"hideWidgets": [],
+		},
 			
-			{ //variables used if second element is chosen
-				"text": "vcmi.optionsTab.widgets.timerModeSwitch.chess",
-				"showWidgets": [],
-				"hideWidgets": ["labelTurnDurationValue", "sliderTurnDuration"],
-			},
-		],
-		"timerPresets" :
-		[
-			...
-		]
-	}
+		{ //variables used if second element is chosen
+			"text": "vcmi.optionsTab.widgets.timerModeSwitch.chess",
+			"showWidgets": [],
+			"hideWidgets": ["labelTurnDurationValue", "sliderTurnDuration"],
+		},
+	],
+	"timerPresets" :
+	[
+		...
+	]
+}
 ```
 
 Now we show and hide elements, but visually you still can some "artifacts":
@@ -302,20 +302,20 @@ It's because options tab background image we use has those elements drawn. Let's
 It should be drawn before all other timer elements:
 
 ```json
-		...
-		// timer
-		{
-			"name": "timerBackground",
-			"type": "picture",
-			"image": "timchebk",
-			"position": {"x": 0, "y": 530}
-		},
+...
+// timer
+{
+	"name": "timerBackground",
+	"type": "picture",
+	"image": "timchebk",
+	"position": {"x": 0, "y": 530}
+},
 		
-		{
-			"name": "timerModeSwitch",
-			...
-		},
-		...
+{
+	"name": "timerModeSwitch",
+	...
+	},
+...
 ```
 
 This background must be visible for chess timer and hidden for classic timer. Just put its name `"timerBackground"` into `"hideWidgets"` and `"showWidgets"` for corresponding elements.
@@ -329,17 +329,17 @@ We should add text input fields, to specify different timers. We will use backgr
 There are 4 different timers: base, turn, battle and creature. Read about them here: https://github.com/vcmi/vcmi/issues/1364
 We can add editors for them into items list, their format will be following:
 ```json
-		{
-			"name": "chessFieldBase",
-			"type": "textInput",
-			"background": "timerField", 
-			"alignment": "center",
-			"text": "00:00", //default text
-			"rect": {"x": 54, "y": 557, "w": 84, "h": 25},
-			"offset": {"x": 0, "y": 0},
-			"callback": "parseAndSetTimer_base", //callback to specify base timer value from string
-			"help": "vcmi.optionsTab.widgets.chessFieldBase.help"
-		},
+{
+	"name": "chessFieldBase",
+	"type": "textInput",
+	"background": "timerField", 
+	"alignment": "center",
+	"text": "00:00", //default text
+	"rect": {"x": 54, "y": 557, "w": 84, "h": 25},
+	"offset": {"x": 0, "y": 0},
+	"callback": "parseAndSetTimer_base", //callback to specify base timer value from string
+	"help": "vcmi.optionsTab.widgets.chessFieldBase.help"
+},
 ```
 
 Add three remaining elements for different timers by yourself. You can play with all settings, except callback. There are 4 predefined callbacks to setup timers:
