@@ -400,7 +400,7 @@ Predefined fonts:
 ### Hint text
 
 Hint text is a pair of strings, one is usually shown in status bar when cursor hovers element, another hint while right button pressed.
-Each of elements is a [Text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text)
+Each of elements is a [Text](#text)
 
 ```
 {
@@ -441,7 +441,7 @@ Configurable object has following structure:
 
 `variables` - variables, which can be used by object. Meaningful variable names are predefined for each object
 
-`customTypes` - description of custom widgets, which can be used for this object, see [Custom widgets](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#custom-widgets)
+`customTypes` - description of custom widgets, which can be used for this object, see [Custom widgets](#custom-widgets)
 
 `library` - same as above, but custom widgets are described in separate json, this parameter should contain path to library json is specified
 
@@ -507,7 +507,7 @@ Use to show single frame from animation
 
 `"position"`: [position](#position)
 
-`"image": string`, specify filename
+`"image": string`, specify filename, animation only (def, json)
 
 `"group": integer` optional, specify animation group
 
@@ -525,7 +525,7 @@ Filling area with texture
 
 `"position"`: [position](#position)
 
-`"image": string`, specify filename
+`"image": string`, specify filename, animation only (def, json)
 
 `"repeat": bool`, play only once or repeat animation
 
@@ -567,11 +567,69 @@ Filling area with texture
 
 ### Button
 
+`"position"`: [position](#position)
+
+`"image": string`, specify filename, animation only (def, json)
+
+`"help"`: [hint](#hint-text)
+
+`"imageOrder": []` array of 4 integers, each is responsible for frame to be shown in different states: normal, pressed, blocked and highlighted
+
+`"borderColor"`: [color](#color), optional
+
+`"hotkey"`: [shortcut](#shortcut), optional
+
+`"callback": string` optional, callback to be called on press
+
+`"items": []` array of widgets to be shown as overlay (caption [label](#label), for example)
+
 ### Toggle button
+
+`"position"`: [position](#position)
+
+`"image": string`, specify filename, animation only (def, json)
+
+`"help"`: [hint](#hint-text)
+
+`"imageOrder": []` array of 4 integers, each is responsible for frame to be shown in different states: normal, pressed, blocked and highlighted
+
+`"callback": string` optional, callback to be called on selection
+
+`"selected": bool`, optional, is selected by default
+
+`"items": []` array of widgets to be shown as overlay (caption [label](#label), for example)
 
 ### Toggle group
 
+Group of [toggle buttons](#toggle-button), when one is selected, other will be de-selected
+
+`"position"`: [position](#position)
+
+`"callback": string` optional, callback to be called when one of toggles is selected
+
+`"items": []` array of [toggle buttons](#toggle-button)
+
 ### Slider
+
+`"position"`: [position](#position)
+
+`"size": integer` size in pixels
+
+`"style": string`, can be `"brown"` or `"blue"`
+
+`"itemsVisible": integer`, how many items are visible
+
+`"itemsTotal": integer`, how many items in total
+
+`"selected": integer`, current state for slider
+
+`"orientation" string`, can be `"horizontal"` or `"vertical"`
+
+`"callback": string` callback to be called on state change
+
+`"scrollBounds":` [rect](#rect), optional
+
+`"panningStep": integer`, optional
 
 ### Layout
 
