@@ -8,6 +8,7 @@
 * [Markets](https://github.com/vcmi/vcmi/wiki/Markets)
 * [Translations](https://github.com/vcmi/vcmi/wiki/Translations)
 * [VCMI Campaign format](https://github.com/vcmi/vcmi/wiki/VCMI-Campaign-format)
+* [Configurable UI](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets)
 ### Development
 * [Build on Windows](https://github.com/vcmi/vcmi/wiki/Get-started-with-building-VCMI-on-Windows)
 * [Release process](https://github.com/vcmi/vcmi/wiki/Release-process)
