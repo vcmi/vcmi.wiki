@@ -12,20 +12,38 @@ This submod offers extended options while player creates new game.
 For random map tab it defines UI to select RMG template, select map size bigger than XL, configure teams and roads.
 For options tab it introduces UI for chess timers.
 
-Mod has following structure
+## Creating mod structure
+
+To start making mod, create following folders structure;
 ```
 extendedLobby/
 |- content/
 |  |- sprites/
-|  |  |- ... (all assets)
 |  |- config/
 |  |  |- widgets/
-|  |  |  |- optionsTab.json
-|  |  |  |- randomMapTab.json
-|  |  |  |- randomMapTeamsWidget.json
 |- mod.json
 ```
 
+File `mod.json` is generic and could look like this:
+```json
+{
+	"name" : "Extended lobby options (tutorial)",
+	"description" : "See tutorial here https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets",
+	"version" : "0.1",
+	"modType" : "Interface",
+	"compatibility":
+	{
+		"min" : "1.4.0"
+	},
+}
+```
 
+
+
+Files `optionsTab.json` and `randomMapTab.json` overrides existing files from `config/widgets`. Original files defines UI as it is in original game. Let's start with copying those fi
+
+## Options tab
+
+Let's start our mod with copying original
 
 # Documentation
