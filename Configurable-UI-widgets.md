@@ -353,3 +353,185 @@ And what we want to do is to hide/show those fields when classic/chess times is 
 We are done! You can find more information about configurable UI elements in documentation section.
 
 # Documentation
+
+## Types
+
+All fields have format `"key": value`
+There are different basic types, which can be used as value.
+
+### Primitive types
+
+Read JSON documentation for primitive types description: https://www.json.org/json-en.html
+
+### Text
+
+Load predefined text which can be localised, examples:
+`"vcmi.otherOptions.availableCreaturesAsDwellingLabel"`
+`"core.genrltxt.738"`
+
+### Position
+
+Point with two coordinates, example:
+`{ "x": 43, "y": -28 }`
+
+### Rect
+
+Rectangle ares, example:
+`{ "x": 28, "y": 220, "w": 108, "h": 50 }`
+
+### Text alignment
+
+Defines text alignment, can be one of values:
+`"center"`, `"left"`, `"right"`
+
+### Color
+
+Predefined colors:
+`"yellow"`, `"white"`, `"gold"`, `"green"`, `"orange"`, `"bright-yellow"`
+
+To have custom color make an array of four elements in RGBA notation:
+`[255, 128, 0, 255]`
+
+### Font
+
+Predefined fonts:
+`"big"`, `"medium"`, `"small"`, `"tiny"`, `"calisto"`
+
+### Hint text
+
+Hint text is a pair of strings, one is usually shown in status bar when cursor hovers element, another hint while right button pressed.
+Each of elements is a [Text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text)
+
+```
+{
+  "hover": "Text",
+  "help": "Text
+}
+```
+
+If one string specified, it will be applied for both hover and help.
+
+`"text"`
+
+### Shortcut
+
+String value defines shortcut. Some examples of shortcuts:
+`"globalAccept", "globalCancel", "globalReturn","globalFullscreen", "globalOptions", "globalBackspace", "globalMoveFocus"`
+
+Full list is TBD
+
+### [VCMI-1.4] Player color
+
+One of predefined values:
+`"red"`, `"blue"`, `"tan"`, `"green"`, `"orange"`, `"purple"`, `"teal"`, `"pink"`
+
+## Configurable objects
+
+Configurable object has following structure:
+```json
+{
+	"items": [],
+	"variables": {}, //optional
+	"customTypes": {}, //optional
+	"library": {} //optional
+}
+```
+
+`items` - array of widgets to be created. Widgets are created in sequentially in same order as they described.
+`variables` - variables, which can be used by object. Meaningful variable names are predefined for each object
+`customTypes` - description of custom widgets, which can be used for this object, see [Custom widgets](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#custom-widgets)
+`library` - same as above, but custom widgets are described in separate json, this parameter should contain path to library json is specified
+
+## Basic widgets
+
+### Label
+
+`"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+`"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+`"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+`"text"`: [text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text),
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+
+### Multi-line label
+
+`"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+`"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+`"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+`"text"`: [text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text),
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+`"rect"`: [rect](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#rect) //text area
+`"adoptHeight": bool` //if true, text area height will be adopted automatically based on content
+
+### Label group
+
+`"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+`"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
+`"color"`: [color](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#color),
+`"items": []` array of elements
+
+**Label group item**
+
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+`"text"`: [text](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text),
+
+### Picture
+
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+`"image": string`, specify filename
+`"visible": bool`, optional
+`"playerColored", bool`, optional, if true will be colorised to current player
+
+### Image
+
+Use to show single frame from animation
+
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+`"image": string`, specify filename
+`"group": integer` optional, specify animation group
+`"frame": integer` optional, specify animation frame
+
+### Texture
+
+Filling area with texture
+
+`"image": string`, specify filename
+`"rect"`: [rect](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#rect)
+
+### Animation
+
+`"position"`: [position](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#position)
+`"image": string`, specify filename
+`"repeat": bool`, play only once or repeat animation
+`"group": integer` optional, specify animation group
+`"alpha": integer` optional, specify alpha opacity
+`"callback": string` optional, callback to be called after animation complete
+`"frames": []` optional, array of frame ranges to show
+
+**Frame range**
+
+`"start": integer`, first frame
+`"end": integer`, last frame
+
+### [VCMI-1.4] Text input
+
+### Button
+
+### Toggle button
+
+### Toggle group
+
+### Slider
+
+### Layout
+
+## Advanced widgets
+
+Advanced widgets are widgets which also behave as configurable objects
+
+### Combo box
+
+## High-level widgets
+
+## Custom widgets
+
+## For developers
