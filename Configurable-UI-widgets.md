@@ -12,6 +12,8 @@ This submod offers extended options while player creates new game.
 For random map tab it defines UI to select RMG template, select map size bigger than XL, configure teams and roads.
 For options tab it introduces UI for chess timers.
 
+In this tutorial we will recreate options tab to support chess timers UI.
+
 ## Creating mod structure
 
 To start making mod, create following folders structure;
@@ -40,7 +42,7 @@ File `mod.json` is generic and could look like this:
 
 After that you can copy `extendedLobby/ folder to `mods/` folder and your mod will immediately appear in launcher but it does nothing for now.
 
-## Options tab
+### Making layout for timer
 
 Let's copy `config/widgets/optionsTab.json` file from VCMI folder to `content/config/widgets/` folder from our mod.
 It defines UI for options tab as it designed in original game, we will keep everything related to player settings and will modify only timer area.
@@ -76,6 +78,76 @@ Let's find first element, which is label
 }
 ```
 
+And modify it a bit
+```json
+		{
+			"name": "labelTimer", //add name, only for convenience
+			"type": "label",
+			"font": "small",
+			"alignment": "center",
+			"color": "yellow",
+			"text": "vcmi.optionsTab.widgets.labelTimer", //replace text
+			"position": {"x": 104, "y": 542} //move to the left
+		},
+```
 
+But we also need proper background image for this label. Add image widget BEFORE labelTimer widget:
+```json
+		{
+			"type": "picture",
+			"image": "RmgTTBk",
+			"position": {"x": 54, "y": 532}
+		},
+		{
+			"name": "labelTimer", //add name, only for convenience
+			...
+		},
+```
+In order to make it work, add file `RmgTTBk.bmp` to `content/sprites/`
+
+Elements named `labelTurnDurationValue` and `sliderTurnDuration` we will keep without change - they are needed to configure classic timer.
+
+# Adding combo box
+
+Now, let's add combo box.
+
+Copy image `DrDoCoBk.bmp` to `content/sprites/`. Button objects use animated images to show different button states.
+For normal, pressed, blocked and highlighted. Our combo box inherits this behavior, so let's convert image to animation.
+In order to do it, we need to create file `DrDoCoBk.json` in same folder `content/sprites/` with following content:
+
+```json
+{
+    "sequences" :
+    [
+        {
+            "group" : 0,
+            "frames" :
+            [
+                "DrDoCoBk.bmp"
+            ]
+        }
+    ]
+}
+```
+
+Thus we created file with animation, containing single frame which can be used for combo box.
+
+Let's add one more element after `//timer` comment:
+
+```json
+		...
+		//timer
+		{
+			"name": "timerModeSwitch",
+			"type": "comboBox",
+			"image": "DrDoCoBk",
+			"position": {"x": 158, "y": 532},
+			"imageOrder": [0, 0, 0, 0],
+		},
+```
+
+`imageOrder` helps VCMI to understand, which frame from animation to use in normal, pressed, blocked and highlighted states. In our case they will be same and we use 0 frame from `DrDoCoBk` animation.
+
+We also want to
 
 # Documentation
