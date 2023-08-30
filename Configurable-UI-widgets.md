@@ -449,7 +449,7 @@ Configurable object has following structure:
 
 ### Label
 
-`"font"`: [font](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#font)
+`"font"`: [font](#font)
 
 `"alignment"`: [alignment](https://github.com/vcmi/vcmi/wiki/Configurable-UI-widgets/#text-alignment),
 
