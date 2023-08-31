@@ -8,7 +8,7 @@
   - [Basic widgets](#basic-widgets)
   - [High-level widgets](#high-level-widgets)
   - [Custom widgets](#custom-widgets)
-  - [For developers](#for-developers)
+- [For developers](#for-developers)
 
 # Introduction
 
@@ -744,4 +744,46 @@ Used only as special object for [combo box](#combo-box)
 
 ## Custom widgets
 
-## For developers
+# For developers
+
+While designing a new element, you can make it configurable to reuse all functionality described above. It will provide flexibility to further changes as well as modding capabilities.
+
+Class should inherit `InterfaceObjectConfigurable`.
+```C++
+#include "gui/InterfaceObjectConfigurable.h" //assuming we are in client folder
+
+class MyYesNoDialog: public InterfaceObjectConfigurable
+{
+}
+```
+
+`InterfaceObjectConfigurable` doesn't have default constructor, but has possibility to specify arguments to be passed to `CIntObject`.
+
+To make new object work, it's sufficient to define constructor, which receives const reference to `JsonNode`.
+
+```C++
+MyYesNoDialog::MyYesNoDialog(const JsonNode & config):
+	InterfaceObjectConfigurable(), //you can pass arguments same as for CIntObject
+{
+	//register custom builders
+	REGISTER_BUILDER("MyItem", &MyYesNoDialog::buildMyItem);
+
+	//add callbacks which can be used by widgets
+	addCallback("okPressed", std::bind(&MyYesNoDialog::onOk, this, std::placeholders::_1));
+	addCallback("cancelPressed", std::bind(&MyYesNoDialog::onCancel, this, std::placeholders::_1));
+
+	build(config); //after this point all widgets are built and accessible
+
+	//access widgets by name
+	if(auto w = widget<CButton>("cancel"))
+	{
+		//now you can do something with button
+	}
+}
+```
+
+## Callbacks
+
+## Custom widgets
+
+## Variables
