@@ -607,7 +607,7 @@ Filling area with texture
 
 `"help"`: [hint](#hint-text)
 
-`"callback": string` optional, callback to be called on text changed
+`"callback": string` optional, callback to be called on text changed. Input text is passed to callback function as an argument.
 
 ### Button
 
@@ -627,7 +627,7 @@ Filling area with texture
 
 `"hotkey"`: [shortcut](#shortcut), optional
 
-`"callback": string` optional, callback to be called on press
+`"callback": string` optional, callback to be called on press. No arguments are passed to callback function.
 
 `"items": []` array of widgets to be shown as overlay (caption [label](#label), for example)
 
@@ -645,7 +645,7 @@ Filling area with texture
 
 `"imageOrder": []` array of 4 integers, each is responsible for frame to be shown in different states: normal, pressed, blocked and highlighted
 
-`"callback": string` optional, callback to be called on selection
+`"callback": string` optional, callback to be called on selection. Toggle identifier is passed to callback function as an argument.
 
 `"selected": bool`, optional, is selected by default
 
@@ -685,7 +685,7 @@ Group of [toggle buttons](#toggle-button), when one is selected, other will be d
 
 `"orientation" string`, can be `"horizontal"` or `"vertical"`
 
-`"callback": string` callback to be called on state change
+`"callback": string` callback to be called on state change. Slider position is passed to callback function as an argument.
 
 `"scrollBounds":` [rect](#rect), optional
 
@@ -786,4 +786,48 @@ MyYesNoDialog::MyYesNoDialog(const JsonNode & config):
 
 ## Custom widgets
 
+You can build custom widgets, related to your UI element specifically. Like in example above, there is Item widget, which can be also used on JSON config.
+
+```C++
+REGISTER_BUILDER("myItem", &MyYesNoDialog::buildMyItem);
+```
+
+You have to define function, which takes JsonNode as an argument and return pointer to built widget
+
+```C++
+std::shared_ptr<MyYesNoDialog::Item> MyYesNoDialog::buildMyItem(const JsonNode & config)
+{
+	auto position = readPosition(config["position"]);
+	return std::make_shared<MyYesNoDialog::Item>(*this, position); //define Item object as you want
+}
+```
+
+After that, if your JSON file has items with type "MyItem", the new Item element will be constructed.
+
+```json
+{
+	"items":
+	[
+		{
+			"type": "myItem",
+			"position": {"x": 100, "y": 50}
+		}
+	]
+}
+```
+
 ## Variables
+
+After calling `build(config)` variables defined in config JSON file become available. You can interpret them and use in callbacks or in element code
+
+```C++
+build(config);
+
+if(variables["colorfulText"].Bool())
+{
+	if(auto w = widget<CLabel>("text"))
+	{
+		w->setColor(getMyPlayerColor()); //for reference only, getMyPlayerColor is not defined
+	}
+}
+```
