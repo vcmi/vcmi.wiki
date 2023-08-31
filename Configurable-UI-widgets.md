@@ -1,11 +1,6 @@
-# Introduction
+# Table of contents
 
-VCMI has capabilities to change some UI elements in your mods beyond only replacing one image with another. Not all UI elements are possible to modify currently, but development team is expanding them.
-
-Elements possible to modify are located in `config/widgets`.
-
-### Content
-
+- [Introduction](#introduction)
 - [Tutorial](#tutorial)
 - [Documentation](#documentation)
   - [Types](#types)
@@ -14,6 +9,12 @@ Elements possible to modify are located in `config/widgets`.
   - [High-level widgets](#high-level-widgets)
   - [Custom widgets](#custom-widgets)
   - [For developers](#for-developers)
+
+# Introduction
+
+VCMI has capabilities to change some UI elements in your mods beyond only replacing one image with another. Not all UI elements are possible to modify currently, but development team is expanding them.
+
+Elements possible to modify are located in `config/widgets`.
 
 # Tutorial
 
