@@ -4,6 +4,17 @@ VCMI has capabilities to change some UI elements in your mods beyond only replac
 
 Elements possible to modify are located in `config/widgets`.
 
+### Content
+
+- [Tutorial](#tutorial)
+- [Documentation](#documentation)
+  - [Types](#types)
+  - [Configurable objects](#configurable-objects)
+  - [Basic widgets](#basic-widgets)
+  - [High-level widgets](#high-level-widgets)
+  - [Custom widgets](#custom-widgets)
+  - [For developers](#for-developers)
+
 # Tutorial
 
 Let's take `extendedLobby` mod from `vcmi-extras` as an example for VCMI-1.4. [Example sources](https://github.com/vcmi-mods/vcmi-extras/tree/vcmi-1.4/Mods/extendedLobby).
@@ -449,6 +460,10 @@ Configurable object has following structure:
 
 ### Label
 
+`"type": "label"`
+
+`"name": "string"` optional, object name
+
 `"font"`: [font](#font)
 
 `"alignment"`: [alignment](#text-alignment),
@@ -459,7 +474,11 @@ Configurable object has following structure:
 
 `"position"`: [position](#position)
 
-### Multi-line label
+### [VCMI-1.4] Multi-line label
+
+`"type": "multiLineLabel"`
+
+`"name": "string"` optional, object name
 
 `"font"`: [font](#font)
 
@@ -477,6 +496,10 @@ Configurable object has following structure:
 
 ### Label group
 
+`"type": "labelGroup"`
+
+`"name": "string"` optional, object name
+
 `"font"`: [font](#font)
 
 `"alignment"`: [alignment](#text-alignment),
@@ -493,6 +516,10 @@ Configurable object has following structure:
 
 ### Picture
 
+`"type": "picture"`
+
+`"name": "string"` optional, object name
+
 `"position"`: [position](#position)
 
 `"image": string`, specify filename
@@ -504,6 +531,10 @@ Configurable object has following structure:
 ### Image
 
 Use to show single frame from animation
+
+`"type": "image"`
+
+`"name": "string"` optional, object name
 
 `"position"`: [position](#position)
 
@@ -517,11 +548,19 @@ Use to show single frame from animation
 
 Filling area with texture
 
+`"type": "texture"`
+
+`"name": "string"` optional, object name
+
 `"image": string`, specify filename
 
 `"rect"`: [rect](#rect)
 
 ### Animation
+
+`"type": "animation"`
+
+`"name": "string"` optional, object name
 
 `"position"`: [position](#position)
 
@@ -545,6 +584,10 @@ Filling area with texture
 
 ### [VCMI-1.4] Text input
 
+`"type": "textInput"`
+
+`"name": "string"` optional, object name
+
 `"rect"`: [rect](#rect)
 
 `"backgroundOffset": [position](#position)
@@ -567,6 +610,10 @@ Filling area with texture
 
 ### Button
 
+`"type": "button"`
+
+`"name": "string"` optional, object name
+
 `"position"`: [position](#position)
 
 `"image": string`, specify filename, animation only (def, json)
@@ -584,6 +631,10 @@ Filling area with texture
 `"items": []` array of widgets to be shown as overlay (caption [label](#label), for example)
 
 ### Toggle button
+
+`"type": "toggleButton"`
+
+`"name": "string"` optional, object name
 
 `"position"`: [position](#position)
 
@@ -603,6 +654,10 @@ Filling area with texture
 
 Group of [toggle buttons](#toggle-button), when one is selected, other will be de-selected
 
+`"type": "toggleGroup"`
+
+`"name": "string"` optional, object name
+
 `"position"`: [position](#position)
 
 `"callback": string` optional, callback to be called when one of toggles is selected
@@ -610,6 +665,10 @@ Group of [toggle buttons](#toggle-button), when one is selected, other will be d
 `"items": []` array of [toggle buttons](#toggle-button)
 
 ### Slider
+
+`"type": "slider"`
+
+`"name": "string"` optional, object name
 
 `"position"`: [position](#position)
 
@@ -631,13 +690,54 @@ Group of [toggle buttons](#toggle-button), when one is selected, other will be d
 
 `"panningStep": integer`, optional
 
+### Combo box
+
+`"type": "comboBox"`
+
+`"name": "string"` optional, object name
+
+`"position"`: [position](#position)
+
+`"image": string`, specify filename, animation only (def, json)
+
+`"help"`: [hint](#hint-text)
+
+`"imageOrder": []` array of 4 integers, each is responsible for frame to be shown in different states: normal, pressed, blocked and highlighted
+
+`"borderColor"`: [color](#color), optional
+
+`"hotkey"`: [shortcut](#shortcut), optional
+
+`"items": []` array of widgets to be shown as overlay, for example, [label](#label)
+
+`"dropDown" : {}` description of [drop down](#drop-down) menu widget
+
+### Drop down
+
+Used only as special object for [combo box](#combo-box)
+
+`"items": []` array of widgets to be built. Usually contains background [picture](#picture), [slider](#slider) and item elements.
+
+**Item elements**
+
+`"type": "item"`
+
+`"name": "string"` optional, object name
+
+`"position"`: [position](#position)
+
+`"items": []` array of overlay widgets with certain types and names:
+ - `"name": "hoverImage"`, `"type": ` [picture](#picture) - image to be shown when cursor hovers elements
+ - `"name": "labelName"`, `"type": ` [label](#label) - element caption
+
+**Callbacks**
+ - `sliderMove` connect to slider callback to correctly navigate over elements
+
 ### Layout
 
-## Advanced widgets
+`"type": "layout"`
 
-Advanced widgets are widgets which also behave as configurable objects
-
-### Combo box
+`"name": "string"` optional, object name
 
 ## High-level widgets
 
