@@ -145,7 +145,8 @@ Rewardable object is defined similarly to other objects, with key difference bei
 //determines way to select granted rewards if multiple options are available
 // "selectFirst",  - first reward which passes "limiter" will be granted to player
 // "selectPlayer", - player will be allowed to choose between rewards (e.g. treasure chest)
-"selectMode" : "selectFirst", "selectPlayer"
+// "selectRandom", - reward will be chosen randomly
+"selectMode" : "selectFirst", "selectPlayer", "selectRandom"
 
 }
 ```
