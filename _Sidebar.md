@@ -1,6 +1,7 @@
 ### [Roadmap](https://github.com/vcmi/vcmi/wiki/Roadmap)
 ### [Privacy policy](https://github.com/vcmi/vcmi/wiki/VCMI-App-Privacy-Policy)
 ### Testing
+* [Game Keyboard Shortcuts (in progress)](https://github.com/vcmi/vcmi/issues/1834)
 * [Cheat codes](https://github.com/vcmi/vcmi/wiki/Cheat-Codes)
 * [Client commands](https://github.com/vcmi/vcmi/wiki/Client-commands)
 ### Modding
